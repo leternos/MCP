@@ -1,0 +1,6067 @@
+{
+ "obra": "Dicionário Analógico da Língua Portuguesa",
+ "autor": "Francisco Ferreira dos Santos Azevedo",
+ "metodo": "Roget",
+ "classes": [
+  {
+   "classe": "I",
+   "nome": "RELAÇÕES ABSTRATAS",
+   "nome_completo": "CLASSE I. PALAVRAS QUE EXPRESSAM RELAÇÕES ABSTRATAS",
+   "faixa": [
+    1,
+    179
+   ],
+   "divisoes": [
+    {
+     "divisao": "I",
+     "nome": "EXISTÊNCIA",
+     "subdivisoes": [
+      {
+       "nome": "1o) Ser — abstrato",
+       "grupos": [
+        {
+         "numero": "1",
+         "titulo": "Existência",
+         "polo": "tese"
+        },
+        {
+         "numero": "2",
+         "titulo": "Inexistência",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Ser — concreto",
+       "grupos": [
+        {
+         "numero": "3",
+         "titulo": "Substancialidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "4",
+         "titulo": "Insubstancialidade",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Existência formal",
+       "grupos": [
+        {
+         "numero": "5",
+         "titulo": "Intrinsecabilidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "6",
+         "titulo": "Extrinsecabilidade",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Existência modal",
+       "secoes": [
+        {
+         "nome": "ABSOLUTA",
+         "grupos": [
+          {
+           "numero": "7",
+           "titulo": "Estado",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "RELATIVA",
+         "grupos": [
+          {
+           "numero": "8",
+           "titulo": "Circunstância",
+           "polo": "neutro"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "II",
+     "nome": "RELAÇÃO",
+     "subdivisoes": [
+      {
+       "nome": "1o) Relação absoluta",
+       "grupos": [
+        {
+         "numero": "9",
+         "titulo": "Relação",
+         "polo": "tese"
+        },
+        {
+         "numero": "10",
+         "titulo": "Não relação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "11",
+         "titulo": "Consanguinidade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "12",
+         "titulo": "Correlação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "13",
+         "titulo": "Identidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "14",
+         "titulo": "Contraste",
+         "polo": "antitese"
+        },
+        {
+         "numero": "15",
+         "titulo": "Diferença",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Relação contínua",
+       "grupos": [
+        {
+         "numero": "16",
+         "titulo": "Uniformidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "16a",
+         "titulo": "Diversidade",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Relação parcial",
+       "grupos": [
+        {
+         "numero": "17",
+         "titulo": "Semelhança",
+         "polo": "tese"
+        },
+        {
+         "numero": "18",
+         "titulo": "Dessemelhança",
+         "polo": "antitese"
+        },
+        {
+         "numero": "19",
+         "titulo": "Imitação",
+         "polo": "tese"
+        },
+        {
+         "numero": "20",
+         "titulo": "Originalidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "20a",
+         "titulo": "Variedade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "21",
+         "titulo": "(Resultado da imitação)",
+         "polo": "tese"
+        },
+        {
+         "numero": "22",
+         "titulo": "(Coisa que serve de cópia)",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Relação geral",
+       "grupos": [
+        {
+         "numero": "23",
+         "titulo": "Acordo",
+         "polo": "tese"
+        },
+        {
+         "numero": "24",
+         "titulo": "Desacordo",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "III",
+     "nome": "QUANTIDADE",
+     "subdivisoes": [
+      {
+       "nome": "1o) Quantidade simples",
+       "secoes": [
+        {
+         "nome": "Absoluta",
+         "grupos": [
+          {
+           "numero": "25",
+           "titulo": "Quantidade",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "Relativa",
+         "grupos": [
+          {
+           "numero": "26",
+           "titulo": "Grau",
+           "polo": "neutro"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "2o) Quantidade comparativa",
+       "secoes": [
+        {
+         "grupos": [
+          {
+           "numero": "27",
+           "titulo": "Igualdade",
+           "polo": "tese"
+          },
+          {
+           "numero": "28",
+           "titulo": "Desigualdade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "29",
+           "titulo": "Média",
+           "polo": "neutro"
+          },
+          {
+           "numero": "30",
+           "titulo": "Compensação",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "Quantidade por comparação",
+         "grupos": [
+          {
+           "numero": "31",
+           "titulo": "Grandeza",
+           "polo": "neutro"
+          },
+          {
+           "numero": "32",
+           "titulo": "Pouquidão",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "Por comparação com um objeto semelhante",
+         "grupos": [
+          {
+           "numero": "33",
+           "titulo": "Superioridade",
+           "polo": "tese"
+          },
+          {
+           "numero": "34",
+           "titulo": "Inferioridade",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "Variações de quantidade",
+         "grupos": [
+          {
+           "numero": "35",
+           "titulo": "Aumento",
+           "polo": "tese"
+          },
+          {
+           "numero": "36",
+           "titulo": "Diminuição",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "3o) Quantidade subordinada",
+       "grupos": [
+        {
+         "numero": "37",
+         "titulo": "Adição",
+         "polo": "tese"
+        },
+        {
+         "numero": "38",
+         "titulo": "Subtração",
+         "polo": "antitese"
+        },
+        {
+         "numero": "39",
+         "titulo": "(Coisa acrescentada)",
+         "polo": "tese"
+        },
+        {
+         "numero": "40",
+         "titulo": "(Coisa restante)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "41",
+         "titulo": "Mistura",
+         "polo": "tese"
+        },
+        {
+         "numero": "42",
+         "titulo": "(Ausência de mistura)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "43",
+         "titulo": "Junção",
+         "polo": "tese"
+        },
+        {
+         "numero": "44",
+         "titulo": "Disjunção",
+         "polo": "antitese"
+        },
+        {
+         "numero": "45",
+         "titulo": "Vínculo",
+         "polo": "neutro"
+        },
+        {
+         "numero": "46",
+         "titulo": "Coesão",
+         "polo": "tese"
+        },
+        {
+         "numero": "47",
+         "titulo": "Incoesão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "48",
+         "titulo": "Combinação",
+         "polo": "tese"
+        },
+        {
+         "numero": "49",
+         "titulo": "Decomposição",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Quantidade concreta",
+       "grupos": [
+        {
+         "numero": "50",
+         "titulo": "Todo",
+         "polo": "tese"
+        },
+        {
+         "numero": "51",
+         "titulo": "Parte",
+         "polo": "antitese"
+        },
+        {
+         "numero": "52",
+         "titulo": "Completamento",
+         "polo": "tese"
+        },
+        {
+         "numero": "53",
+         "titulo": "Deficiência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "54",
+         "titulo": "Composição",
+         "polo": "tese"
+        },
+        {
+         "numero": "55",
+         "titulo": "Omissão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "56",
+         "titulo": "Componente",
+         "polo": "tese"
+        },
+        {
+         "numero": "57",
+         "titulo": "Alheamento",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "IV",
+     "nome": "ORDEM",
+     "subdivisoes": [
+      {
+       "nome": "1o) Ordem em geral",
+       "grupos": [
+        {
+         "numero": "58",
+         "titulo": "Ordem",
+         "polo": "tese"
+        },
+        {
+         "numero": "59",
+         "titulo": "Desordem",
+         "polo": "antitese"
+        },
+        {
+         "numero": "60",
+         "titulo": "(redução à ordem)",
+         "polo": "tese"
+        },
+        {
+         "numero": "61",
+         "titulo": "Desarranjo",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Ordem consecutiva",
+       "grupos": [
+        {
+         "numero": "62",
+         "titulo": "Precedência",
+         "polo": "tese"
+        },
+        {
+         "numero": "63",
+         "titulo": "(o que vem depois)",
+         "polo": "tese"
+        },
+        {
+         "numero": "64",
+         "titulo": "Precursor",
+         "polo": "tese"
+        },
+        {
+         "numero": "65",
+         "titulo": "Sucessor",
+         "polo": "antitese"
+        },
+        {
+         "numero": "66",
+         "titulo": "Começo",
+         "polo": "tese"
+        },
+        {
+         "numero": "67",
+         "titulo": "Fim",
+         "polo": "antitese"
+        },
+        {
+         "numero": "68",
+         "titulo": "Meio",
+         "polo": "neutro"
+        },
+        {
+         "numero": "69",
+         "titulo": "Continuidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "70",
+         "titulo": "Descontinuidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "71",
+         "titulo": "Termo",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Ordem coletiva",
+       "grupos": [
+        {
+         "numero": "72",
+         "titulo": "Reunião",
+         "polo": "tese"
+        },
+        {
+         "numero": "73",
+         "titulo": "Dispersão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "74",
+         "titulo": "(Lugar de reunião)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "75",
+         "titulo": "Classe",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Ordem distributiva",
+       "grupos": [
+        {
+         "numero": "76",
+         "titulo": "Inclusão",
+         "polo": "tese"
+        },
+        {
+         "numero": "77",
+         "titulo": "Exclusão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "78",
+         "titulo": "Generalidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "79",
+         "titulo": "Especialidade",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "5o) Ordem categórica",
+       "grupos": [
+        {
+         "numero": "80",
+         "titulo": "Regularidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "81",
+         "titulo": "Multiformidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "82",
+         "titulo": "Conformidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "83",
+         "titulo": "Desconformidade",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "V",
+     "nome": "NÚMERO",
+     "subdivisoes": [
+      {
+       "nome": "1o) Número abstrato",
+       "grupos": [
+        {
+         "numero": "84",
+         "titulo": "Número",
+         "polo": "neutro"
+        },
+        {
+         "numero": "85",
+         "titulo": "Numeração",
+         "polo": "neutro"
+        },
+        {
+         "numero": "86",
+         "titulo": "Lista",
+         "polo": "neutro"
+        },
+        {
+         "numero": "87",
+         "titulo": "Isolamento",
+         "polo": "tese"
+        },
+        {
+         "numero": "88",
+         "titulo": "Acompanhamento",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Número determinado",
+       "grupos": [
+        {
+         "numero": "89",
+         "titulo": "Dualidade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "90",
+         "titulo": "Duplicação",
+         "polo": "tese"
+        },
+        {
+         "numero": "91",
+         "titulo": "(Divisão em duas partes)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "92",
+         "titulo": "Trialidade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "93",
+         "titulo": "Triplicação",
+         "polo": "tese"
+        },
+        {
+         "numero": "94",
+         "titulo": "(Divisão em três partes)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "95",
+         "titulo": "Quaternidade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "96",
+         "titulo": "Quadruplicação.",
+         "polo": "tese"
+        },
+        {
+         "numero": "97",
+         "titulo": "(Divisão em quatro partes)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "98",
+         "titulo": "numerais cardinais",
+         "polo": "neutro"
+        },
+        {
+         "numero": "99",
+         "titulo": "numerais ordinais",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Número indeterminado",
+       "grupos": [
+        {
+         "numero": "100",
+         "titulo": "Pluralidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "100a",
+         "titulo": "Singularidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "101",
+         "titulo": "Zero",
+         "polo": "neutro"
+        },
+        {
+         "numero": "102",
+         "titulo": "Multidão",
+         "polo": "tese"
+        },
+        {
+         "numero": "103",
+         "titulo": "Pouquidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "104",
+         "titulo": "Repetição",
+         "polo": "neutro"
+        },
+        {
+         "numero": "105",
+         "titulo": "Infinidade",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "VI",
+     "nome": "TEMPO",
+     "subdivisoes": [
+      {
+       "nome": "1o) Tempo absoluto",
+       "grupos": [
+        {
+         "numero": "106",
+         "titulo": "Tempo",
+         "polo": "tese"
+        },
+        {
+         "numero": "107",
+         "titulo": "Nunca",
+         "polo": "antitese"
+        },
+        {
+         "numero": "108",
+         "titulo": "(Duração limitada)",
+         "polo": "tese"
+        },
+        {
+         "numero": "109",
+         "titulo": "(Duração indefinida)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "110",
+         "titulo": "(Longa duração)",
+         "polo": "tese"
+        },
+        {
+         "numero": "111",
+         "titulo": "Transitoriedade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "112",
+         "titulo": "(Duração sem fim)",
+         "polo": "tese"
+        },
+        {
+         "numero": "113",
+         "titulo": "Instantaneidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "114",
+         "titulo": "(Registro e medida do tempo)",
+         "polo": "tese"
+        },
+        {
+         "numero": "115",
+         "titulo": "(Erro de data)",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Tempo relativo",
+       "secoes": [
+        {
+         "nome": "I. Relativo a sucessão",
+         "grupos": [
+          {
+           "numero": "116",
+           "titulo": "Prioridade",
+           "polo": "tese"
+          },
+          {
+           "numero": "117",
+           "titulo": "Posterioridade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "118",
+           "titulo": "Tempo presente",
+           "polo": "tese"
+          },
+          {
+           "numero": "119",
+           "titulo": "(Tempo diferente do presente)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "120",
+           "titulo": "Sincronismo",
+           "polo": "neutro"
+          },
+          {
+           "numero": "121",
+           "titulo": "Futuro",
+           "polo": "tese"
+          },
+          {
+           "numero": "122",
+           "titulo": "Passado",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "II. Relativo a um período determinado",
+         "grupos": [
+          {
+           "numero": "123",
+           "titulo": "Novidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "124",
+           "titulo": "Velharia",
+           "polo": "antitese"
+          },
+          {
+           "numero": "125",
+           "titulo": "Manhã",
+           "polo": "tese"
+          },
+          {
+           "numero": "126",
+           "titulo": "Tarde",
+           "polo": "antitese"
+          },
+          {
+           "numero": "127",
+           "titulo": "Infância",
+           "polo": "tese"
+          },
+          {
+           "numero": "128",
+           "titulo": "Velhice = cardo extremus",
+           "polo": "antitese"
+          },
+          {
+           "numero": "129",
+           "titulo": "Infante",
+           "polo": "tese"
+          },
+          {
+           "numero": "130",
+           "titulo": "Ancião",
+           "polo": "antitese"
+          },
+          {
+           "numero": "131",
+           "titulo": "Adolescência",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "III. Tempo relativo a um efeito ou propósito",
+         "grupos": [
+          {
+           "numero": "132",
+           "titulo": "Presteza",
+           "polo": "tese"
+          },
+          {
+           "numero": "133",
+           "titulo": "Demora",
+           "polo": "antitese"
+          },
+          {
+           "numero": "134",
+           "titulo": "Oportunidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "135",
+           "titulo": "Inoportunidade",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "3o) Tempo periódico",
+       "grupos": [
+        {
+         "numero": "136",
+         "titulo": "Frequência",
+         "polo": "tese"
+        },
+        {
+         "numero": "137",
+         "titulo": "Infrequência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "138",
+         "titulo": "(Frequência periódica)",
+         "polo": "tese"
+        },
+        {
+         "numero": "139",
+         "titulo": "(Frequência irregular)",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "VII",
+     "nome": "MUDANÇA",
+     "subdivisoes": [
+      {
+       "nome": "1o) Mudança simples",
+       "grupos": [
+        {
+         "numero": "140",
+         "titulo": "Mudança",
+         "polo": "tese"
+        },
+        {
+         "numero": "141",
+         "titulo": "(Ausência de mudança)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "142",
+         "titulo": "(Mudança de ação para repouso)",
+         "polo": "tese"
+        },
+        {
+         "numero": "143",
+         "titulo": "(Continuação de ação)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "144",
+         "titulo": "(Mudança gradual)",
+         "polo": "tese"
+        },
+        {
+         "numero": "145",
+         "titulo": "Reversão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "146",
+         "titulo": "(Mudança súbita ou violenta)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "147",
+         "titulo": "(Mudança de uma coisa por outra)",
+         "polo": "tese"
+        },
+        {
+         "numero": "148",
+         "titulo": "(Mudança dupla ou recíproca)",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2º) Mudança composta",
+       "secoes": [
+        {
+         "grupos": [
+          {
+           "numero": "149",
+           "titulo": "Mutabilidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "150",
+           "titulo": "Estabilidade",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "Presente",
+         "grupos": [
+          {
+           "numero": "151",
+           "titulo": "Eventualidade",
+           "polo": "tese"
+          }
+         ]
+        },
+        {
+         "nome": "Futuro",
+         "grupos": [
+          {
+           "numero": "152",
+           "titulo": "Destino",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "VIII",
+     "nome": "CAUSA",
+     "subdivisoes": [
+      {
+       "nome": "1o) Constância de efeito",
+       "secoes": [
+        {
+         "nome": "Antecedente constante",
+         "grupos": [
+          {
+           "numero": "153",
+           "titulo": "Causa",
+           "polo": "tese"
+          }
+         ]
+        },
+        {
+         "nome": "Consequente constante",
+         "grupos": [
+          {
+           "numero": "154",
+           "titulo": "Efeito",
+           "polo": "antitese"
+          },
+          {
+           "numero": "155",
+           "titulo": "(Determinação de causa)",
+           "polo": "tese"
+          },
+          {
+           "numero": "156",
+           "titulo": "(Ausência de causa assinalável)",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "2o) Relação entre causa e efeito",
+       "secoes": [
+        {
+         "grupos": [
+          {
+           "numero": "157",
+           "titulo": "Poder",
+           "polo": "tese"
+          },
+          {
+           "numero": "158",
+           "titulo": "Impotência",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "Graus de potência",
+         "grupos": [
+          {
+           "numero": "159",
+           "titulo": "Força",
+           "polo": "tese"
+          },
+          {
+           "numero": "160",
+           "titulo": "Fraqueza",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "3o) Poder em ação",
+       "grupos": [
+        {
+         "numero": "161",
+         "titulo": "Produção",
+         "polo": "tese"
+        },
+        {
+         "numero": "162",
+         "titulo": "Destruição",
+         "polo": "antitese"
+        },
+        {
+         "numero": "163",
+         "titulo": "Reprodução",
+         "polo": "neutro"
+        },
+        {
+         "numero": "164",
+         "titulo": "Produtor",
+         "polo": "tese"
+        },
+        {
+         "numero": "165",
+         "titulo": "Destruidor",
+         "polo": "antitese"
+        },
+        {
+         "numero": "166",
+         "titulo": "Ascendência",
+         "polo": "tese"
+        },
+        {
+         "numero": "167",
+         "titulo": "Posteridade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "168",
+         "titulo": "Produtividade",
+         "polo": "tese"
+        },
+        {
+         "numero": "169",
+         "titulo": "Improdutividade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "170",
+         "titulo": "Agência",
+         "polo": "neutro"
+        },
+        {
+         "numero": "171",
+         "titulo": "(Energia física)",
+         "polo": "tese"
+        },
+        {
+         "numero": "172",
+         "titulo": "(Inércia física)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "173",
+         "titulo": "Violência",
+         "polo": "tese"
+        },
+        {
+         "numero": "174",
+         "titulo": "Moderação",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Poder indireto",
+       "grupos": [
+        {
+         "numero": "175",
+         "titulo": "Influência",
+         "polo": "tese"
+        },
+        {
+         "numero": "175a",
+         "titulo": "(Ausência de influência)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "176",
+         "titulo": "Tendência",
+         "polo": "neutro"
+        },
+        {
+         "numero": "177",
+         "titulo": "Risco",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "5o) Combinação de causas",
+       "grupos": [
+        {
+         "numero": "178",
+         "titulo": "Concorrência",
+         "polo": "tese"
+        },
+        {
+         "numero": "179",
+         "titulo": "Resistência",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "classe": "II",
+   "nome": "ESPAÇO",
+   "nome_completo": "CLASSE II. ESPAÇO",
+   "faixa": [
+    180,
+    315
+   ],
+   "divisoes": [
+    {
+     "divisao": "I",
+     "nome": "ESPAÇO EM GERAL",
+     "subdivisoes": [
+      {
+       "nome": "1o) Espaço considerado abstratamente",
+       "grupos": [
+        {
+         "numero": "180",
+         "titulo": "(Espaço indefinido)",
+         "polo": "tese"
+        },
+        {
+         "numero": "180a",
+         "titulo": "Inextensão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "181",
+         "titulo": "(Espaço definido)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "182",
+         "titulo": "Lugar",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Espaço relativo",
+       "grupos": [
+        {
+         "numero": "183",
+         "titulo": "Situação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "184",
+         "titulo": "Localização",
+         "polo": "tese"
+        },
+        {
+         "numero": "185",
+         "titulo": "Deslocação",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Existência no espaço",
+       "grupos": [
+        {
+         "numero": "186",
+         "titulo": "Presença",
+         "polo": "tese"
+        },
+        {
+         "numero": "187",
+         "titulo": "Ausência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "188",
+         "titulo": "Habitante",
+         "polo": "tese"
+        },
+        {
+         "numero": "189",
+         "titulo": "(Lugar de habitação)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "190",
+         "titulo": "Conteúdo",
+         "polo": "neutro"
+        },
+        {
+         "numero": "191",
+         "titulo": "Receptáculo",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "II",
+     "nome": "DIMENSÕES",
+     "subdivisoes": [
+      {
+       "nome": "1o) Em geral",
+       "grupos": [
+        {
+         "numero": "192",
+         "titulo": "Tamanho",
+         "polo": "tese"
+        },
+        {
+         "numero": "193",
+         "titulo": "Pequenez",
+         "polo": "antitese"
+        },
+        {
+         "numero": "194",
+         "titulo": "Dilatação",
+         "polo": "tese"
+        },
+        {
+         "numero": "195",
+         "titulo": "Contração",
+         "polo": "antitese"
+        },
+        {
+         "numero": "196",
+         "titulo": "Distância",
+         "polo": "tese"
+        },
+        {
+         "numero": "197",
+         "titulo": "Proximidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "198",
+         "titulo": "Intervalo",
+         "polo": "tese"
+        },
+        {
+         "numero": "199",
+         "titulo": "Contiguidade",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Lineal",
+       "grupos": [
+        {
+         "numero": "200",
+         "titulo": "Comprimento",
+         "polo": "tese"
+        },
+        {
+         "numero": "201",
+         "titulo": "Encurtamento",
+         "polo": "antitese"
+        },
+        {
+         "numero": "202",
+         "titulo": "Largura",
+         "polo": "tese"
+        },
+        {
+         "numero": "203",
+         "titulo": "Estreiteza",
+         "polo": "antitese"
+        },
+        {
+         "numero": "204",
+         "titulo": "Camada",
+         "polo": "tese"
+        },
+        {
+         "numero": "205",
+         "titulo": "Filamento",
+         "polo": "antitese"
+        },
+        {
+         "numero": "206",
+         "titulo": "Altura",
+         "polo": "tese"
+        },
+        {
+         "numero": "207",
+         "titulo": "Baixeza",
+         "polo": "antitese"
+        },
+        {
+         "numero": "208",
+         "titulo": "Profundidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "209",
+         "titulo": "(Pouca profundidade)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "210",
+         "titulo": "Cume",
+         "polo": "tese"
+        },
+        {
+         "numero": "211",
+         "titulo": "Base",
+         "polo": "antitese"
+        },
+        {
+         "numero": "212",
+         "titulo": "Verticalidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "213",
+         "titulo": "Horizontalidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "214",
+         "titulo": "Pendura",
+         "polo": "tese"
+        },
+        {
+         "numero": "215",
+         "titulo": "Suporte",
+         "polo": "antitese"
+        },
+        {
+         "numero": "216",
+         "titulo": "Paralelismo",
+         "polo": "tese"
+        },
+        {
+         "numero": "217",
+         "titulo": "Obliquidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "218",
+         "titulo": "Inversão",
+         "polo": "neutro"
+        },
+        {
+         "numero": "219",
+         "titulo": "Cruzamento",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Central",
+       "secoes": [
+        {
+         "nome": "I. Em geral",
+         "grupos": [
+          {
+           "numero": "220",
+           "titulo": "Exterioridade",
+           "polo": "tese"
+          },
+          {
+           "numero": "221",
+           "titulo": "Interioridade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "222",
+           "titulo": "Centralidade",
+           "polo": "neutro"
+          },
+          {
+           "numero": "223",
+           "titulo": "Cobertura",
+           "polo": "tese"
+          },
+          {
+           "numero": "224",
+           "titulo": "Forro",
+           "polo": "antitese"
+          },
+          {
+           "numero": "225",
+           "titulo": "Indumentária",
+           "polo": "tese"
+          },
+          {
+           "numero": "226",
+           "titulo": "Despimento",
+           "polo": "antitese"
+          },
+          {
+           "numero": "227",
+           "titulo": "Circunjacência",
+           "polo": "tese"
+          },
+          {
+           "numero": "228",
+           "titulo": "Interjacência",
+           "polo": "antitese"
+          },
+          {
+           "numero": "229",
+           "titulo": "Circunscrição",
+           "polo": "neutro"
+          },
+          {
+           "numero": "230",
+           "titulo": "Contorno",
+           "polo": "neutro"
+          },
+          {
+           "numero": "231",
+           "titulo": "Borda",
+           "polo": "neutro"
+          },
+          {
+           "numero": "232",
+           "titulo": "Cerca",
+           "polo": "neutro"
+          },
+          {
+           "numero": "233",
+           "titulo": "Limite",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "II. Em especial",
+         "grupos": [
+          {
+           "numero": "234",
+           "titulo": "Frente",
+           "polo": "tese"
+          },
+          {
+           "numero": "235",
+           "titulo": "Retaguarda",
+           "polo": "antitese"
+          },
+          {
+           "numero": "236",
+           "titulo": "Lateralidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "237",
+           "titulo": "Contraposição",
+           "polo": "antitese"
+          },
+          {
+           "numero": "238",
+           "titulo": "Destra",
+           "polo": "tese"
+          },
+          {
+           "numero": "239",
+           "titulo": "Sinistra",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "III",
+     "nome": "FORMA",
+     "subdivisoes": [
+      {
+       "nome": "1o) Em geral",
+       "grupos": [
+        {
+         "numero": "240",
+         "titulo": "Forma",
+         "polo": "tese"
+        },
+        {
+         "numero": "241",
+         "titulo": "(Ausência ou destruição de forma)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "242",
+         "titulo": "(Regularidade de forma)",
+         "polo": "tese"
+        },
+        {
+         "numero": "243",
+         "titulo": "Assimetria",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Especial",
+       "grupos": [
+        {
+         "numero": "244",
+         "titulo": "Angularidade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "245",
+         "titulo": "Curvatura",
+         "polo": "tese"
+        },
+        {
+         "numero": "246",
+         "titulo": "Direitura",
+         "polo": "antitese"
+        },
+        {
+         "numero": "247",
+         "titulo": "(Circularidade simples)",
+         "polo": "tese"
+        },
+        {
+         "numero": "248",
+         "titulo": "(Circularidade complexa)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "249",
+         "titulo": "Esfericidade",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Superficial",
+       "grupos": [
+        {
+         "numero": "250",
+         "titulo": "Convexidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "251",
+         "titulo": "Planeza",
+         "polo": "antitese"
+        },
+        {
+         "numero": "252",
+         "titulo": "Concavidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "253",
+         "titulo": "Agudeza",
+         "polo": "tese"
+        },
+        {
+         "numero": "254",
+         "titulo": "Embotamento",
+         "polo": "antitese"
+        },
+        {
+         "numero": "255",
+         "titulo": "Lisura",
+         "polo": "tese"
+        },
+        {
+         "numero": "256",
+         "titulo": "(Falta de lisura)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "257",
+         "titulo": "Encaixe",
+         "polo": "neutro"
+        },
+        {
+         "numero": "258",
+         "titulo": "Dobra",
+         "polo": "neutro"
+        },
+        {
+         "numero": "259",
+         "titulo": "Sulco",
+         "polo": "neutro"
+        },
+        {
+         "numero": "260",
+         "titulo": "Abertura",
+         "polo": "tese"
+        },
+        {
+         "numero": "261",
+         "titulo": "Fechamento",
+         "polo": "antitese"
+        },
+        {
+         "numero": "262",
+         "titulo": "(Instrumentos perfurantes)",
+         "polo": "tese"
+        },
+        {
+         "numero": "263",
+         "titulo": "Tapador",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "IV",
+     "nome": "MOVIMENTO",
+     "subdivisoes": [
+      {
+       "nome": "1o) Movimento em geral",
+       "grupos": [
+        {
+         "numero": "264",
+         "titulo": "Movimento",
+         "polo": "tese"
+        },
+        {
+         "numero": "265",
+         "titulo": "Imobilidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "266",
+         "titulo": "(Locomoção por terra)",
+         "polo": "tese"
+        },
+        {
+         "numero": "267",
+         "titulo": "(Locomoção por água ou ar)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "268",
+         "titulo": "Viajante",
+         "polo": "tese"
+        },
+        {
+         "numero": "269",
+         "titulo": "Equipagem",
+         "polo": "antitese"
+        },
+        {
+         "numero": "270",
+         "titulo": "Transferência",
+         "polo": "neutro"
+        },
+        {
+         "numero": "271",
+         "titulo": "Carregador",
+         "polo": "neutro"
+        },
+        {
+         "numero": "272",
+         "titulo": "(veículo terrestre)",
+         "polo": "tese"
+        },
+        {
+         "numero": "273",
+         "titulo": "(veículo marítimo/aéreo)",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Graus de movimento",
+       "grupos": [
+        {
+         "numero": "274",
+         "titulo": "Velocidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "275",
+         "titulo": "Vagareza",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Movimento e força",
+       "grupos": [
+        {
+         "numero": "276",
+         "titulo": "Impulso",
+         "polo": "tese"
+        },
+        {
+         "numero": "277",
+         "titulo": "Recuo",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Movimento e direção",
+       "grupos": [
+        {
+         "numero": "278",
+         "titulo": "Direção",
+         "polo": "tese"
+        },
+        {
+         "numero": "279",
+         "titulo": "Desvio",
+         "polo": "antitese"
+        },
+        {
+         "numero": "280",
+         "titulo": "(Marchando na frente)",
+         "polo": "tese"
+        },
+        {
+         "numero": "281",
+         "titulo": "(Marchando atrás)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "282",
+         "titulo": "(Movimento para frente)",
+         "polo": "tese"
+        },
+        {
+         "numero": "283",
+         "titulo": "(Movimento para trás)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "284",
+         "titulo": "(Movimento comunicado a um objeto situado na frente)",
+         "polo": "tese"
+        },
+        {
+         "numero": "285",
+         "titulo": "(Movimento comunicado a um objeto situado atrás)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "286",
+         "titulo": "(Movimento para)",
+         "polo": "tese"
+        },
+        {
+         "numero": "287",
+         "titulo": "(Movimento de)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "288",
+         "titulo": "(Movimento para, ativamente)",
+         "polo": "tese"
+        },
+        {
+         "numero": "289",
+         "titulo": "(Movimento de, ativamente)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "290",
+         "titulo": "(Movimento convergente)",
+         "polo": "tese"
+        },
+        {
+         "numero": "291",
+         "titulo": "(Movimento divergente)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "292",
+         "titulo": "(Movimento terminal)",
+         "polo": "tese"
+        },
+        {
+         "numero": "293",
+         "titulo": "(Movimento inicial)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "294",
+         "titulo": "(Movimento para dentro)",
+         "polo": "tese"
+        },
+        {
+         "numero": "295",
+         "titulo": "(Movimento para fora)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "296",
+         "titulo": "(Movimento para dentro, ativamente)",
+         "polo": "tese"
+        },
+        {
+         "numero": "297",
+         "titulo": "(Movimento para fora, ativamente)",
+         "polo": "tese"
+        },
+        {
+         "numero": "298",
+         "titulo": "Comida",
+         "polo": "tese"
+        },
+        {
+         "numero": "299",
+         "titulo": "Excreção",
+         "polo": "antitese"
+        },
+        {
+         "numero": "300",
+         "titulo": "(Entrada forçada)",
+         "polo": "tese"
+        },
+        {
+         "numero": "301",
+         "titulo": "(Saída forçada)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "302",
+         "titulo": "(Movimento através de)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "303",
+         "titulo": "(Movimento para além da meta)",
+         "polo": "tese"
+        },
+        {
+         "numero": "304",
+         "titulo": "(Movimento que não atinge a meta)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "305",
+         "titulo": "(Movimento para cima)",
+         "polo": "tese"
+        },
+        {
+         "numero": "306",
+         "titulo": "(Movimento para baixo)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "307",
+         "titulo": "Elevação",
+         "polo": "tese"
+        },
+        {
+         "numero": "308",
+         "titulo": "Depressão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "309",
+         "titulo": "Salto",
+         "polo": "tese"
+        },
+        {
+         "numero": "310",
+         "titulo": "Mergulho",
+         "polo": "antitese"
+        },
+        {
+         "numero": "311",
+         "titulo": "(Movimento curvilíneo)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "312",
+         "titulo": "Rotação",
+         "polo": "tese"
+        },
+        {
+         "numero": "313",
+         "titulo": "Evolução",
+         "polo": "antitese"
+        },
+        {
+         "numero": "314",
+         "titulo": "(Movimento oscilatório)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "315",
+         "titulo": "(Movimento irregular)",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "classe": "III",
+   "nome": "MATÉRIA",
+   "nome_completo": "CLASSE III. MATÉRIA",
+   "faixa": [
+    316,
+    449
+   ],
+   "divisoes": [
+    {
+     "divisao": "I",
+     "nome": "MATÉRIA EM GERAL",
+     "subdivisoes": [
+      {
+       "nome": null,
+       "grupos": [
+        {
+         "numero": "316",
+         "titulo": "Matéria",
+         "polo": "tese"
+        },
+        {
+         "numero": "317",
+         "titulo": "Imaterialidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "318",
+         "titulo": "Universo",
+         "polo": "neutro"
+        },
+        {
+         "numero": "319",
+         "titulo": "Gravidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "320",
+         "titulo": "Leveza",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "II",
+     "nome": "MATÉRIA INORGÂNICA",
+     "subdivisoes": [
+      {
+       "nome": "1o) Sólidos",
+       "grupos": [
+        {
+         "numero": "321",
+         "titulo": "Densidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "322",
+         "titulo": "Ralidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "323",
+         "titulo": "Rigidez",
+         "polo": "tese"
+        },
+        {
+         "numero": "324",
+         "titulo": "Flexibilidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "325",
+         "titulo": "Elasticidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "326",
+         "titulo": "Falta de elasticidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "327",
+         "titulo": "Tenacidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "328",
+         "titulo": "Fragilidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "329",
+         "titulo": "Textura",
+         "polo": "neutro"
+        },
+        {
+         "numero": "330",
+         "titulo": "Pulverização",
+         "polo": "neutro"
+        },
+        {
+         "numero": "331",
+         "titulo": "Atrito",
+         "polo": "tese"
+        },
+        {
+         "numero": "332",
+         "titulo": "(Ausência de atrito)",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Fluidos",
+       "secoes": [
+        {
+         "nome": "I. Em geral",
+         "grupos": [
+          {
+           "numero": "333",
+           "titulo": "Fluidez",
+           "polo": "neutro"
+          },
+          {
+           "numero": "334",
+           "titulo": "Gás",
+           "polo": "neutro"
+          },
+          {
+           "numero": "335",
+           "titulo": "Liquefação",
+           "polo": "tese"
+          },
+          {
+           "numero": "336",
+           "titulo": "Vaporização",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "II. Específico",
+         "grupos": [
+          {
+           "numero": "337",
+           "titulo": "Água",
+           "polo": "tese"
+          },
+          {
+           "numero": "338",
+           "titulo": "Ar",
+           "polo": "antitese"
+          },
+          {
+           "numero": "339",
+           "titulo": "Umidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "340",
+           "titulo": "Secura",
+           "polo": "antitese"
+          },
+          {
+           "numero": "341",
+           "titulo": "Oceano",
+           "polo": "tese"
+          },
+          {
+           "numero": "342",
+           "titulo": "Terra",
+           "polo": "antitese"
+          },
+          {
+           "numero": "343",
+           "titulo": "Golfo",
+           "polo": "tese"
+          },
+          {
+           "numero": "344",
+           "titulo": "Planície",
+           "polo": "antitese"
+          },
+          {
+           "numero": "345",
+           "titulo": "Pântano",
+           "polo": "tese"
+          },
+          {
+           "numero": "346",
+           "titulo": "Ilha",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "III. Em movimento",
+         "grupos": [
+          {
+           "numero": "347",
+           "titulo": "Corrente",
+           "polo": "neutro"
+          },
+          {
+           "numero": "348",
+           "titulo": "(líquido em movimento)",
+           "polo": "tese"
+          },
+          {
+           "numero": "349",
+           "titulo": "(Ar em movimento)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "350",
+           "titulo": "(Canal para passagem de líquido)",
+           "polo": "tese"
+          },
+          {
+           "numero": "351",
+           "titulo": "(Canal para passagem de ar)",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "3o) Fluidos imperfeitos",
+       "grupos": [
+        {
+         "numero": "352",
+         "titulo": "Meio líquido",
+         "polo": "tese"
+        },
+        {
+         "numero": "353",
+         "titulo": "(Mistura de ar e água)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "354",
+         "titulo": "Pasta",
+         "polo": "tese"
+        },
+        {
+         "numero": "355",
+         "titulo": "Untuosidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "356",
+         "titulo": "(Matéria gordurosa)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "356a",
+         "titulo": "Resina",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "III",
+     "nome": "MATÉRIA ORGÂNICA",
+     "subdivisoes": [
+      {
+       "nome": "1o) Vitalidade",
+       "secoes": [
+        {
+         "nome": "I. Em geral",
+         "grupos": [
+          {
+           "numero": "357",
+           "titulo": "Organização",
+           "polo": "tese"
+          },
+          {
+           "numero": "358",
+           "titulo": "Não organização",
+           "polo": "antitese"
+          },
+          {
+           "numero": "359",
+           "titulo": "Vida",
+           "polo": "tese"
+          },
+          {
+           "numero": "360",
+           "titulo": "Morte",
+           "polo": "antitese"
+          },
+          {
+           "numero": "361",
+           "titulo": "(Destruição da vida; morte violenta)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "362",
+           "titulo": "Cadáver",
+           "polo": "neutro"
+          },
+          {
+           "numero": "363",
+           "titulo": "Enterro",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "II. Especial",
+         "grupos": [
+          {
+           "numero": "364",
+           "titulo": "Animalidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "365",
+           "titulo": "Vegetabilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "366",
+           "titulo": "Animal",
+           "polo": "tese"
+          },
+          {
+           "numero": "367",
+           "titulo": "Vegetal",
+           "polo": "antitese"
+          },
+          {
+           "numero": "368",
+           "titulo": "(Ciência dos animais)",
+           "polo": "tese"
+          },
+          {
+           "numero": "369",
+           "titulo": "(Ciência das plantas)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "370",
+           "titulo": "(Economia ou tratamento dos animais)",
+           "polo": "tese"
+          },
+          {
+           "numero": "371",
+           "titulo": "(Economia ou tratamento dos vegetais)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "372",
+           "titulo": "Humanidade",
+           "polo": "neutro"
+          },
+          {
+           "numero": "373",
+           "titulo": "Macho",
+           "polo": "tese"
+          },
+          {
+           "numero": "374",
+           "titulo": "Fêmea",
+           "polo": "antitese"
+          },
+          {
+           "numero": "374a",
+           "titulo": "(Ambivalência entre os sexos)",
+           "polo": "neutro"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "2o) Sensação",
+       "secoes": [
+        {
+         "nome": "I. Geral",
+         "grupos": [
+          {
+           "numero": "375",
+           "titulo": "(Sensibilidade [tb. física])",
+           "polo": "tese"
+          },
+          {
+           "numero": "376",
+           "titulo": "(Insensibilidade [tb. física])",
+           "polo": "antitese"
+          },
+          {
+           "numero": "377",
+           "titulo": "(Prazer físico)",
+           "polo": "tese"
+          },
+          {
+           "numero": "378",
+           "titulo": "(Dor física)",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "1o) Tato",
+         "grupos": [
+          {
+           "numero": "379",
+           "titulo": "Tato",
+           "polo": "neutro"
+          },
+          {
+           "numero": "380",
+           "titulo": "(Sensação do tato)",
+           "polo": "tese"
+          },
+          {
+           "numero": "381",
+           "titulo": "(Insensibilidade tátil)",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "2o) Calor",
+         "grupos": [
+          {
+           "numero": "382",
+           "titulo": "Calor",
+           "polo": "tese"
+          },
+          {
+           "numero": "383",
+           "titulo": "Frio",
+           "polo": "antitese"
+          },
+          {
+           "numero": "383a",
+           "titulo": "Frescura",
+           "polo": "antitese"
+          },
+          {
+           "numero": "384",
+           "titulo": "Aquecimento",
+           "polo": "tese"
+          },
+          {
+           "numero": "385",
+           "titulo": "Resfriamento",
+           "polo": "antitese"
+          },
+          {
+           "numero": "386",
+           "titulo": "Fornalha",
+           "polo": "tese"
+          },
+          {
+           "numero": "387",
+           "titulo": "Refrigerador",
+           "polo": "antitese"
+          },
+          {
+           "numero": "388",
+           "titulo": "Combustível",
+           "polo": "neutro"
+          },
+          {
+           "numero": "389",
+           "titulo": "Termômetro",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "3o) Gosto",
+         "grupos": [
+          {
+           "numero": "390",
+           "titulo": "Gosto",
+           "polo": "tese"
+          },
+          {
+           "numero": "391",
+           "titulo": "Insipidez",
+           "polo": "antitese"
+          },
+          {
+           "numero": "392",
+           "titulo": "Picante",
+           "polo": "neutro"
+          },
+          {
+           "numero": "393",
+           "titulo": "Tempero",
+           "polo": "neutro"
+          },
+          {
+           "numero": "394",
+           "titulo": "Sabor",
+           "polo": "tese"
+          },
+          {
+           "numero": "395",
+           "titulo": "(Sabor desagradável)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "396",
+           "titulo": "Doçura",
+           "polo": "tese"
+          },
+          {
+           "numero": "397",
+           "titulo": "Azedume",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "4o) Odor",
+         "grupos": [
+          {
+           "numero": "398",
+           "titulo": "Odor",
+           "polo": "tese"
+          },
+          {
+           "numero": "399",
+           "titulo": "(Ausência de odor e olfato)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "400",
+           "titulo": "Fragrância",
+           "polo": "tese"
+          },
+          {
+           "numero": "401",
+           "titulo": "Fedor",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "5o) Som",
+         "grupos": [
+          {
+           "numero": "402",
+           "titulo": "Som",
+           "polo": "tese"
+          },
+          {
+           "numero": "402a",
+           "titulo": "Som de coisas",
+           "polo": "neutro"
+          },
+          {
+           "numero": "403",
+           "titulo": "Silêncio",
+           "polo": "antitese"
+          },
+          {
+           "numero": "404",
+           "titulo": "(Som alto)",
+           "polo": "tese"
+          },
+          {
+           "numero": "405",
+           "titulo": "(Som fraco)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "406",
+           "titulo": "(Som súbito e violento)",
+           "polo": "tese"
+          },
+          {
+           "numero": "407",
+           "titulo": "(Som repetido e prolongado)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "408",
+           "titulo": "Ressonância",
+           "polo": "tese"
+          },
+          {
+           "numero": "408a",
+           "titulo": "Não ressonância",
+           "polo": "antitese"
+          },
+          {
+           "numero": "409",
+           "titulo": "(Som sibilante)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "410",
+           "titulo": "(Som áspero ou desagradável)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "411",
+           "titulo": "Grito",
+           "polo": "neutro"
+          },
+          {
+           "numero": "412",
+           "titulo": "Vozes de animais",
+           "polo": "neutro"
+          },
+          {
+           "numero": "413",
+           "titulo": "Melodia",
+           "polo": "tese"
+          },
+          {
+           "numero": "414",
+           "titulo": "Dissonância",
+           "polo": "antitese"
+          },
+          {
+           "numero": "415",
+           "titulo": "Música",
+           "polo": "neutro"
+          },
+          {
+           "numero": "416",
+           "titulo": "Músico",
+           "polo": "neutro"
+          },
+          {
+           "numero": "417",
+           "titulo": "Instrumentos musicais",
+           "polo": "neutro"
+          },
+          {
+           "numero": "418",
+           "titulo": "(Percepção dos sons)",
+           "polo": "tese"
+          },
+          {
+           "numero": "419",
+           "titulo": "Surdez",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "6o) Luz",
+         "grupos": [
+          {
+           "numero": "420",
+           "titulo": "Luz",
+           "polo": "tese"
+          },
+          {
+           "numero": "420a",
+           "titulo": "Abertura para passagem da luz",
+           "polo": "tese"
+          },
+          {
+           "numero": "421",
+           "titulo": "Obscuridade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "422",
+           "titulo": "Meia-luz",
+           "polo": "neutro"
+          },
+          {
+           "numero": "423",
+           "titulo": "(Fonte de luz)",
+           "polo": "tese"
+          },
+          {
+           "numero": "424",
+           "titulo": "Sombra",
+           "polo": "antitese"
+          },
+          {
+           "numero": "425",
+           "titulo": "Transparência",
+           "polo": "tese"
+          },
+          {
+           "numero": "426",
+           "titulo": "Opacidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "427",
+           "titulo": "Semitransparência",
+           "polo": "neutro"
+          },
+          {
+           "numero": "428",
+           "titulo": "Cor",
+           "polo": "tese"
+          },
+          {
+           "numero": "429",
+           "titulo": "(Ausência de cor; desbotamento)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "430",
+           "titulo": "Brancura",
+           "polo": "tese"
+          },
+          {
+           "numero": "431",
+           "titulo": "Pretidão",
+           "polo": "antitese"
+          },
+          {
+           "numero": "432",
+           "titulo": "Pardo",
+           "polo": "tese"
+          },
+          {
+           "numero": "433",
+           "titulo": "Castanho",
+           "polo": "antitese"
+          },
+          {
+           "numero": "434",
+           "titulo": "Vermelhidão",
+           "polo": "tese"
+          },
+          {
+           "numero": "435",
+           "titulo": "Verde",
+           "polo": "antitese"
+          },
+          {
+           "numero": "436",
+           "titulo": "Amarelo",
+           "polo": "tese"
+          },
+          {
+           "numero": "437",
+           "titulo": "Roxo",
+           "polo": "antitese"
+          },
+          {
+           "numero": "438",
+           "titulo": "Azul",
+           "polo": "tese"
+          },
+          {
+           "numero": "439",
+           "titulo": "Alaranjado",
+           "polo": "antitese"
+          },
+          {
+           "numero": "440",
+           "titulo": "Variegação",
+           "polo": "neutro"
+          },
+          {
+           "numero": "440a",
+           "titulo": "Cores e sinais de cavalos",
+           "polo": "neutro"
+          },
+          {
+           "numero": "440b",
+           "titulo": "Cores e sinais de bois",
+           "polo": "neutro"
+          },
+          {
+           "numero": "440c",
+           "titulo": "Cores e sinais de diversos animais",
+           "polo": "neutro"
+          },
+          {
+           "numero": "440d",
+           "titulo": "Sinais característicos do homem",
+           "polo": "neutro"
+          },
+          {
+           "numero": "440e",
+           "titulo": "Partes do corpo humano",
+           "polo": "neutro"
+          },
+          {
+           "numero": "441",
+           "titulo": "Visão",
+           "polo": "tese"
+          },
+          {
+           "numero": "442",
+           "titulo": "Cegueira",
+           "polo": "antitese"
+          },
+          {
+           "numero": "443",
+           "titulo": "Visão imperfeita",
+           "polo": "neutro"
+          },
+          {
+           "numero": "444",
+           "titulo": "Espectador",
+           "polo": "neutro"
+          },
+          {
+           "numero": "445",
+           "titulo": "Instrumentos de óptica",
+           "polo": "neutro"
+          },
+          {
+           "numero": "446",
+           "titulo": "Visibilidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "447",
+           "titulo": "Invisibilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "448",
+           "titulo": "Aparecimento",
+           "polo": "tese"
+          },
+          {
+           "numero": "449",
+           "titulo": "Desaparecimento",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "classe": "IV",
+   "nome": "ENTENDIMENTO",
+   "nome_completo": "CLASSE IV. ENTENDIMENTO",
+   "faixa": [
+    450,
+    599
+   ],
+   "divisoes": [
+    {
+     "divisao": "I",
+     "nome": "FORMAÇÃO DAS IDEIAS",
+     "subdivisoes": [
+      {
+       "nome": "1o) Operações intelectuais em geral",
+       "grupos": [
+        {
+         "numero": "450",
+         "titulo": "Intelecto",
+         "polo": "neutro"
+        },
+        {
+         "numero": "451",
+         "titulo": "Pensamento",
+         "polo": "tese"
+        },
+        {
+         "numero": "452",
+         "titulo": "(Ausência ou falta de pensamento)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "453",
+         "titulo": "(Objeto do pensamento)",
+         "polo": "tese"
+        },
+        {
+         "numero": "454",
+         "titulo": "Tópico",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Condições e operações",
+       "grupos": [
+        {
+         "numero": "455",
+         "titulo": "(Desejo de saber)",
+         "polo": "tese"
+        },
+        {
+         "numero": "456",
+         "titulo": "(Ausência de curiosidade)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "457",
+         "titulo": "Atenção",
+         "polo": "tese"
+        },
+        {
+         "numero": "458",
+         "titulo": "(Falta de atenção)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "459",
+         "titulo": "Cuidado",
+         "polo": "tese"
+        },
+        {
+         "numero": "460",
+         "titulo": "Negligência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "461",
+         "titulo": "Investigação",
+         "polo": "tese"
+        },
+        {
+         "numero": "462",
+         "titulo": "Resposta",
+         "polo": "antitese"
+        },
+        {
+         "numero": "463",
+         "titulo": "Experiência",
+         "polo": "neutro"
+        },
+        {
+         "numero": "464",
+         "titulo": "Comparação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "465",
+         "titulo": "Discriminação",
+         "polo": "tese"
+        },
+        {
+         "numero": "465a",
+         "titulo": "Indiscriminação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "466",
+         "titulo": "Medida",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Materiais de raciocínio",
+       "secoes": [
+        {
+         "grupos": [
+          {
+           "numero": "467",
+           "titulo": "Evidência",
+           "polo": "tese"
+          },
+          {
+           "numero": "468",
+           "titulo": "(Evidência da parte adversa)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "469",
+           "titulo": "Atenuação",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "Graus de evidência",
+         "grupos": [
+          {
+           "numero": "470",
+           "titulo": "Possibilidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "471",
+           "titulo": "Impossibilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "472",
+           "titulo": "Probabilidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "473",
+           "titulo": "Improbabilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "474",
+           "titulo": "Certeza",
+           "polo": "tese"
+          },
+          {
+           "numero": "475",
+           "titulo": "Incerteza",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "4o) Raciocínio",
+       "grupos": [
+        {
+         "numero": "476",
+         "titulo": "Raciocínio",
+         "polo": "tese"
+        },
+        {
+         "numero": "477",
+         "titulo": "(Ausência de raciocínio)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "478",
+         "titulo": "Demonstração",
+         "polo": "tese"
+        },
+        {
+         "numero": "479",
+         "titulo": "Refutação",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "5o) Resultado do raciocínio",
+       "secoes": [
+        {
+         "grupos": [
+          {
+           "numero": "480",
+           "titulo": "Julgamento",
+           "polo": "tese"
+          },
+          {
+           "numero": "480a",
+           "titulo": "(Resultado de investigação ou indagação)",
+           "polo": "tese"
+          },
+          {
+           "numero": "481",
+           "titulo": "(Julgamento errôneo)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "482",
+           "titulo": "Exageração",
+           "polo": "tese"
+          },
+          {
+           "numero": "483",
+           "titulo": "Depreciação",
+           "polo": "antitese"
+          },
+          {
+           "numero": "484",
+           "titulo": "Crença",
+           "polo": "tese"
+          },
+          {
+           "numero": "485",
+           "titulo": "Descrença",
+           "polo": "antitese"
+          },
+          {
+           "numero": "486",
+           "titulo": "Credulidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "487",
+           "titulo": "Incredulidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "488",
+           "titulo": "Assentimento",
+           "polo": "tese"
+          },
+          {
+           "numero": "489",
+           "titulo": "Dissentimento",
+           "polo": "antitese"
+          },
+          {
+           "numero": "490",
+           "titulo": "Conhecimento",
+           "polo": "tese"
+          },
+          {
+           "numero": "491",
+           "titulo": "Ignorância",
+           "polo": "antitese"
+          },
+          {
+           "numero": "492",
+           "titulo": "Douto",
+           "polo": "tese"
+          },
+          {
+           "numero": "493",
+           "titulo": "Ignorante",
+           "polo": "antitese"
+          },
+          {
+           "numero": "494",
+           "titulo": "(Escopo do conhecimento)",
+           "polo": "tese"
+          },
+          {
+           "numero": "495",
+           "titulo": "Erro",
+           "polo": "antitese"
+          },
+          {
+           "numero": "496",
+           "titulo": "Máxima",
+           "polo": "tese"
+          },
+          {
+           "numero": "497",
+           "titulo": "Absurdo",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "Faculdades",
+         "grupos": [
+          {
+           "numero": "498",
+           "titulo": "Inteligência",
+           "polo": "tese"
+          },
+          {
+           "numero": "499",
+           "titulo": "Imbecilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "500",
+           "titulo": "Sábio",
+           "polo": "tese"
+          },
+          {
+           "numero": "501",
+           "titulo": "Tolo",
+           "polo": "antitese"
+          },
+          {
+           "numero": "502",
+           "titulo": "Sanidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "503",
+           "titulo": "Loucura",
+           "polo": "antitese"
+          },
+          {
+           "numero": "504",
+           "titulo": "Louco",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "6o) Extensão do pensamento",
+       "secoes": [
+        {
+         "nome": "I. Passado",
+         "grupos": [
+          {
+           "numero": "505",
+           "titulo": "Memória",
+           "polo": "tese"
+          },
+          {
+           "numero": "506",
+           "titulo": "Esquecimento",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "II. Futuro",
+         "grupos": [
+          {
+           "numero": "507",
+           "titulo": "Expectativa",
+           "polo": "tese"
+          },
+          {
+           "numero": "508",
+           "titulo": "Surpresa",
+           "polo": "antitese"
+          },
+          {
+           "numero": "509",
+           "titulo": "(Falta de expectativa)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "510",
+           "titulo": "Previdência",
+           "polo": "neutro"
+          },
+          {
+           "numero": "511",
+           "titulo": "Predição",
+           "polo": "neutro"
+          },
+          {
+           "numero": "512",
+           "titulo": "Agouro",
+           "polo": "neutro"
+          },
+          {
+           "numero": "513",
+           "titulo": "Oráculo",
+           "polo": "neutro"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "7o) Pensamento criador",
+       "grupos": [
+        {
+         "numero": "514",
+         "titulo": "Suposição",
+         "polo": "neutro"
+        },
+        {
+         "numero": "515",
+         "titulo": "Imaginação",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "II",
+     "nome": "COMUNICAÇÃO DAS IDEIAS",
+     "subdivisoes": [
+      {
+       "nome": "1o) Natureza das ideias comunicadas",
+       "grupos": [
+        {
+         "numero": "516",
+         "titulo": "Significação",
+         "polo": "tese"
+        },
+        {
+         "numero": "517",
+         "titulo": "Sem significação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "518",
+         "titulo": "Inteligibilidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "519",
+         "titulo": "Ininteligibilidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "520",
+         "titulo": "(Duplo sentido)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "521",
+         "titulo": "Metáfora",
+         "polo": "neutro"
+        },
+        {
+         "numero": "522",
+         "titulo": "Interpretação",
+         "polo": "tese"
+        },
+        {
+         "numero": "523",
+         "titulo": "Interpretação errônea",
+         "polo": "antitese"
+        },
+        {
+         "numero": "524",
+         "titulo": "Intérprete",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Maneiras de comunicação",
+       "grupos": [
+        {
+         "numero": "525",
+         "titulo": "Manifestação",
+         "polo": "tese"
+        },
+        {
+         "numero": "526",
+         "titulo": "Latência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "527",
+         "titulo": "Informação",
+         "polo": "tese"
+        },
+        {
+         "numero": "528",
+         "titulo": "Desinformação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "529",
+         "titulo": "Exposição",
+         "polo": "tese"
+        },
+        {
+         "numero": "530",
+         "titulo": "(Meios de ocultar)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "531",
+         "titulo": "Publicidade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "532",
+         "titulo": "Notícia",
+         "polo": "tese"
+        },
+        {
+         "numero": "533",
+         "titulo": "Segredo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "534",
+         "titulo": "Mensageiro",
+         "polo": "neutro"
+        },
+        {
+         "numero": "535",
+         "titulo": "Afirmação",
+         "polo": "tese"
+        },
+        {
+         "numero": "536",
+         "titulo": "Negação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "537",
+         "titulo": "Ensino",
+         "polo": "tese"
+        },
+        {
+         "numero": "538",
+         "titulo": "Estudo",
+         "polo": "tese"
+        },
+        {
+         "numero": "539",
+         "titulo": "Desensino",
+         "polo": "antitese"
+        },
+        {
+         "numero": "540",
+         "titulo": "Mestre",
+         "polo": "tese"
+        },
+        {
+         "numero": "541",
+         "titulo": "Discípulo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "542",
+         "titulo": "Escola",
+         "polo": "neutro"
+        },
+        {
+         "numero": "543",
+         "titulo": "Veracidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "544",
+         "titulo": "Falsidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "545",
+         "titulo": "Fraude",
+         "polo": "neutro"
+        },
+        {
+         "numero": "546",
+         "titulo": "Mentira",
+         "polo": "neutro"
+        },
+        {
+         "numero": "547",
+         "titulo": "Ingênuo",
+         "polo": "tese"
+        },
+        {
+         "numero": "548",
+         "titulo": "Enganador",
+         "polo": "antitese"
+        },
+        {
+         "numero": "549",
+         "titulo": "Exagero",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Meios de comunicação das ideias",
+       "secoes": [
+        {
+         "nome": "I. Meios naturais",
+         "grupos": [
+          {
+           "numero": "550",
+           "titulo": "Indicação",
+           "polo": "neutro"
+          },
+          {
+           "numero": "551",
+           "titulo": "Registro",
+           "polo": "tese"
+          },
+          {
+           "numero": "552",
+           "titulo": "Supressão",
+           "polo": "antitese"
+          },
+          {
+           "numero": "553",
+           "titulo": "Registrador",
+           "polo": "neutro"
+          },
+          {
+           "numero": "554",
+           "titulo": "Representação",
+           "polo": "tese"
+          },
+          {
+           "numero": "555",
+           "titulo": "(Representação defeituosa)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "556",
+           "titulo": "Pintura",
+           "polo": "neutro"
+          },
+          {
+           "numero": "557",
+           "titulo": "Escultura",
+           "polo": "neutro"
+          },
+          {
+           "numero": "558",
+           "titulo": "Gravura",
+           "polo": "neutro"
+          },
+          {
+           "numero": "559",
+           "titulo": "Artista",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "II. Meios convencionais",
+         "grupos": [
+          {
+           "numero": "560",
+           "titulo": "Linguagem",
+           "polo": "neutro"
+          },
+          {
+           "numero": "561",
+           "titulo": "Letra",
+           "polo": "neutro"
+          },
+          {
+           "numero": "562",
+           "titulo": "Sílaba",
+           "polo": "neutro"
+          },
+          {
+           "numero": "563",
+           "titulo": "Neologismo",
+           "polo": "neutro"
+          },
+          {
+           "numero": "564",
+           "titulo": "Nomenclatura",
+           "polo": "tese"
+          },
+          {
+           "numero": "565",
+           "titulo": "(Denominação imprópria)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "566",
+           "titulo": "Frase",
+           "polo": "neutro"
+          },
+          {
+           "numero": "567",
+           "titulo": "Gramática",
+           "polo": "tese"
+          },
+          {
+           "numero": "568",
+           "titulo": "Solecismo",
+           "polo": "antitese"
+          },
+          {
+           "numero": "569",
+           "titulo": "Estilo",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "Qualidades do estilo",
+         "grupos": [
+          {
+           "numero": "570",
+           "titulo": "Clareza",
+           "polo": "tese"
+          },
+          {
+           "numero": "571",
+           "titulo": "Imprecisão",
+           "polo": "antitese"
+          },
+          {
+           "numero": "572",
+           "titulo": "Concisão",
+           "polo": "tese"
+          },
+          {
+           "numero": "573",
+           "titulo": "Prolixidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "574",
+           "titulo": "Vigor de expressão",
+           "polo": "tese"
+          },
+          {
+           "numero": "575",
+           "titulo": "Frouxidão",
+           "polo": "antitese"
+          },
+          {
+           "numero": "576",
+           "titulo": "Sobriedade",
+           "polo": "tese"
+          },
+          {
+           "numero": "577",
+           "titulo": "Floreio",
+           "polo": "antitese"
+          },
+          {
+           "numero": "578",
+           "titulo": "Elegância",
+           "polo": "tese"
+          },
+          {
+           "numero": "579",
+           "titulo": "Deselegância",
+           "polo": "antitese"
+          },
+          {
+           "numero": "580",
+           "titulo": "Voz",
+           "polo": "tese"
+          },
+          {
+           "numero": "581",
+           "titulo": "Afonia",
+           "polo": "antitese"
+          },
+          {
+           "numero": "582",
+           "titulo": "Discurso",
+           "polo": "tese"
+          },
+          {
+           "numero": "583",
+           "titulo": "(Locução imperfeita)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "584",
+           "titulo": "Loquacidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "585",
+           "titulo": "Taciturnidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "586",
+           "titulo": "Alocução",
+           "polo": "tese"
+          },
+          {
+           "numero": "587",
+           "titulo": "Reação ao discurso",
+           "polo": "antitese"
+          },
+          {
+           "numero": "588",
+           "titulo": "Palestra",
+           "polo": "tese"
+          },
+          {
+           "numero": "589",
+           "titulo": "Monólogo",
+           "polo": "antitese"
+          },
+          {
+           "numero": "590",
+           "titulo": "Escrita",
+           "polo": "neutro"
+          },
+          {
+           "numero": "591",
+           "titulo": "Impressão",
+           "polo": "neutro"
+          },
+          {
+           "numero": "592",
+           "titulo": "Correspondência",
+           "polo": "neutro"
+          },
+          {
+           "numero": "593",
+           "titulo": "Livro",
+           "polo": "neutro"
+          },
+          {
+           "numero": "594",
+           "titulo": "Descrição",
+           "polo": "neutro"
+          },
+          {
+           "numero": "595",
+           "titulo": "Dissertação",
+           "polo": "neutro"
+          },
+          {
+           "numero": "596",
+           "titulo": "Compêndio",
+           "polo": "neutro"
+          },
+          {
+           "numero": "597",
+           "titulo": "Poesia",
+           "polo": "tese"
+          },
+          {
+           "numero": "598",
+           "titulo": "Prosa",
+           "polo": "antitese"
+          },
+          {
+           "numero": "599",
+           "titulo": "Drama",
+           "polo": "neutro"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "classe": "V",
+   "nome": "VONTADE",
+   "nome_completo": "CLASSE V. VONTADE",
+   "faixa": [
+    600,
+    819
+   ],
+   "divisoes": [
+    {
+     "divisao": "I",
+     "nome": "VONTADE INDIVIDUAL",
+     "subdivisoes": [
+      {
+       "nome": "1o) Vontade em geral",
+       "secoes": [
+        {
+         "nome": "I. Atos de vontade",
+         "grupos": [
+          {
+           "numero": "600",
+           "titulo": "Vontade",
+           "polo": "tese"
+          },
+          {
+           "numero": "601",
+           "titulo": "Compulsoriedade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "602",
+           "titulo": "Boa vontade",
+           "polo": "tese"
+          },
+          {
+           "numero": "603",
+           "titulo": "Má vontade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "604",
+           "titulo": "Resolução",
+           "polo": "tese"
+          },
+          {
+           "numero": "604a",
+           "titulo": "Perseverança",
+           "polo": "tese"
+          },
+          {
+           "numero": "605",
+           "titulo": "Irresolução",
+           "polo": "antitese"
+          },
+          {
+           "numero": "606",
+           "titulo": "Obstinação",
+           "polo": "tese"
+          },
+          {
+           "numero": "607",
+           "titulo": "Tergiversação",
+           "polo": "antitese"
+          },
+          {
+           "numero": "608",
+           "titulo": "Capricho",
+           "polo": "neutro"
+          },
+          {
+           "numero": "609",
+           "titulo": "Escolha",
+           "polo": "tese"
+          },
+          {
+           "numero": "609a",
+           "titulo": "(Ausência de escolha)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "610",
+           "titulo": "Rejeição",
+           "polo": "antitese"
+          },
+          {
+           "numero": "611",
+           "titulo": "Predeterminação",
+           "polo": "tese"
+          },
+          {
+           "numero": "612",
+           "titulo": "Ímpeto",
+           "polo": "antitese"
+          },
+          {
+           "numero": "613",
+           "titulo": "Hábito",
+           "polo": "tese"
+          },
+          {
+           "numero": "614",
+           "titulo": "Descostume",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "II. Causas",
+         "grupos": [
+          {
+           "numero": "615",
+           "titulo": "Motivo",
+           "polo": "tese"
+          },
+          {
+           "numero": "615a",
+           "titulo": "Ausência de motivo",
+           "polo": "antitese"
+          },
+          {
+           "numero": "616",
+           "titulo": "Dissuasão",
+           "polo": "antitese"
+          },
+          {
+           "numero": "617",
+           "titulo": "Alegação",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "III. Objetos",
+         "grupos": [
+          {
+           "numero": "618",
+           "titulo": "Bem",
+           "polo": "tese"
+          },
+          {
+           "numero": "619",
+           "titulo": "Mal",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "2o) Vontade em projeto",
+       "secoes": [
+        {
+         "nome": "I. Conceito",
+         "grupos": [
+          {
+           "numero": "620",
+           "titulo": "Intenção",
+           "polo": "tese"
+          },
+          {
+           "numero": "621",
+           "titulo": "(Ausência de desígnio na sucessão dos acontecimentos)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "622",
+           "titulo": "(Desígnio em ação)",
+           "polo": "tese"
+          },
+          {
+           "numero": "623",
+           "titulo": "(Ausência de perseguição)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "624",
+           "titulo": "Desamparo",
+           "polo": "neutro"
+          },
+          {
+           "numero": "625",
+           "titulo": "Trabalho",
+           "polo": "neutro"
+          },
+          {
+           "numero": "626",
+           "titulo": "Plano",
+           "polo": "neutro"
+          },
+          {
+           "numero": "627",
+           "titulo": "(Lugar, meio de passagem)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "628",
+           "titulo": "(Meio do caminho)",
+           "polo": "tese"
+          },
+          {
+           "numero": "629",
+           "titulo": "Circuito",
+           "polo": "antitese"
+          },
+          {
+           "numero": "630",
+           "titulo": "Necessidade",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "II. Relação com o fim",
+         "grupos": [
+          {
+           "numero": "631",
+           "titulo": "Instrumentalidade",
+           "polo": "neutro"
+          },
+          {
+           "numero": "632",
+           "titulo": "Meios",
+           "polo": "neutro"
+          },
+          {
+           "numero": "633",
+           "titulo": "Instrumento",
+           "polo": "neutro"
+          },
+          {
+           "numero": "634",
+           "titulo": "Sucedâneo",
+           "polo": "neutro"
+          },
+          {
+           "numero": "635",
+           "titulo": "Material",
+           "polo": "neutro"
+          },
+          {
+           "numero": "636",
+           "titulo": "Depósito",
+           "polo": "neutro"
+          },
+          {
+           "numero": "637",
+           "titulo": "Provisão",
+           "polo": "tese"
+          },
+          {
+           "numero": "638",
+           "titulo": "Esbanjamento",
+           "polo": "antitese"
+          },
+          {
+           "numero": "639",
+           "titulo": "Suficiência",
+           "polo": "tese"
+          },
+          {
+           "numero": "640",
+           "titulo": "Redundância",
+           "polo": "tese"
+          },
+          {
+           "numero": "641",
+           "titulo": "Insuficiência",
+           "polo": "antitese"
+          },
+          {
+           "numero": "642",
+           "titulo": "Importância",
+           "polo": "tese"
+          },
+          {
+           "numero": "643",
+           "titulo": "(Ausência de importância)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "644",
+           "titulo": "Utilidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "645",
+           "titulo": "Inutilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "646",
+           "titulo": "Conveniência",
+           "polo": "tese"
+          },
+          {
+           "numero": "647",
+           "titulo": "Inconveniência",
+           "polo": "antitese"
+          },
+          {
+           "numero": "648",
+           "titulo": "(Capacidade para produzir o bem)",
+           "polo": "tese"
+          },
+          {
+           "numero": "649",
+           "titulo": "(Capacidade para produzir o mal)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "650",
+           "titulo": "Perfeição",
+           "polo": "tese"
+          },
+          {
+           "numero": "651",
+           "titulo": "Imperfeição",
+           "polo": "antitese"
+          },
+          {
+           "numero": "652",
+           "titulo": "Limpeza",
+           "polo": "tese"
+          },
+          {
+           "numero": "653",
+           "titulo": "Sujidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "654",
+           "titulo": "Saúde",
+           "polo": "tese"
+          },
+          {
+           "numero": "655",
+           "titulo": "Doença",
+           "polo": "antitese"
+          },
+          {
+           "numero": "656",
+           "titulo": "Salubridade",
+           "polo": "tese"
+          },
+          {
+           "numero": "657",
+           "titulo": "Insalubridade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "658",
+           "titulo": "Melhoramento",
+           "polo": "tese"
+          },
+          {
+           "numero": "659",
+           "titulo": "Pioramento",
+           "polo": "antitese"
+          },
+          {
+           "numero": "660",
+           "titulo": "Restauração",
+           "polo": "tese"
+          },
+          {
+           "numero": "661",
+           "titulo": "Recaída",
+           "polo": "antitese"
+          },
+          {
+           "numero": "662",
+           "titulo": "Remédio",
+           "polo": "tese"
+          },
+          {
+           "numero": "663",
+           "titulo": "Veneno",
+           "polo": "antitese"
+          },
+          {
+           "numero": "664",
+           "titulo": "Segurança",
+           "polo": "tese"
+          },
+          {
+           "numero": "665",
+           "titulo": "Perigo",
+           "polo": "antitese"
+          },
+          {
+           "numero": "666",
+           "titulo": "(Meios de segurança)",
+           "polo": "tese"
+          },
+          {
+           "numero": "667",
+           "titulo": "(Fontes de perigos)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "668",
+           "titulo": "Advertência",
+           "polo": "neutro"
+          },
+          {
+           "numero": "669",
+           "titulo": "(Indicação de perigo)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "670",
+           "titulo": "Preservação",
+           "polo": "neutro"
+          },
+          {
+           "numero": "671",
+           "titulo": "Escapatória",
+           "polo": "neutro"
+          },
+          {
+           "numero": "672",
+           "titulo": "Desembaraçamento",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "III. Precursores de um ato",
+         "grupos": [
+          {
+           "numero": "673",
+           "titulo": "Preparação",
+           "polo": "tese"
+          },
+          {
+           "numero": "674",
+           "titulo": "Despreparo",
+           "polo": "antitese"
+          },
+          {
+           "numero": "675",
+           "titulo": "Ensaio",
+           "polo": "neutro"
+          },
+          {
+           "numero": "676",
+           "titulo": "Empreendimento",
+           "polo": "neutro"
+          },
+          {
+           "numero": "677",
+           "titulo": "Uso",
+           "polo": "tese"
+          },
+          {
+           "numero": "678",
+           "titulo": "Desuso",
+           "polo": "antitese"
+          },
+          {
+           "numero": "679",
+           "titulo": "Mau uso",
+           "polo": "neutro"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "3o) Ação",
+       "secoes": [
+        {
+         "nome": "I. Simples",
+         "grupos": [
+          {
+           "numero": "680",
+           "titulo": "Ação",
+           "polo": "tese"
+          },
+          {
+           "numero": "681",
+           "titulo": "Inação",
+           "polo": "antitese"
+          },
+          {
+           "numero": "682",
+           "titulo": "Atividade",
+           "polo": "tese"
+          },
+          {
+           "numero": "683",
+           "titulo": "Inatividade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "684",
+           "titulo": "Pressa",
+           "polo": "tese"
+          },
+          {
+           "numero": "685",
+           "titulo": "Ócio",
+           "polo": "antitese"
+          },
+          {
+           "numero": "686",
+           "titulo": "Esforço",
+           "polo": "tese"
+          },
+          {
+           "numero": "687",
+           "titulo": "Repouso",
+           "polo": "antitese"
+          },
+          {
+           "numero": "688",
+           "titulo": "Fadiga",
+           "polo": "tese"
+          },
+          {
+           "numero": "689",
+           "titulo": "(Recuperação de forças)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "690",
+           "titulo": "Agente",
+           "polo": "neutro"
+          },
+          {
+           "numero": "691",
+           "titulo": "Oficina",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "II. Complexa",
+         "grupos": [
+          {
+           "numero": "692",
+           "titulo": "Conduta",
+           "polo": "neutro"
+          },
+          {
+           "numero": "692a",
+           "titulo": "Artes",
+           "polo": "neutro"
+          },
+          {
+           "numero": "693",
+           "titulo": "Gestão",
+           "polo": "neutro"
+          },
+          {
+           "numero": "694",
+           "titulo": "Diretor",
+           "polo": "neutro"
+          },
+          {
+           "numero": "695",
+           "titulo": "Conselho",
+           "polo": "neutro"
+          },
+          {
+           "numero": "696",
+           "titulo": "Conselho",
+           "polo": "neutro"
+          },
+          {
+           "numero": "697",
+           "titulo": "Preceito",
+           "polo": "neutro"
+          },
+          {
+           "numero": "698",
+           "titulo": "Habilidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "699",
+           "titulo": "Inabilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "700",
+           "titulo": "Proficiente",
+           "polo": "tese"
+          },
+          {
+           "numero": "701",
+           "titulo": "Improficiente",
+           "polo": "antitese"
+          },
+          {
+           "numero": "702",
+           "titulo": "Astúcia",
+           "polo": "tese"
+          },
+          {
+           "numero": "703",
+           "titulo": "Candura",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "4o) Antagonismo",
+       "secoes": [
+        {
+         "nome": "I. Condicional",
+         "grupos": [
+          {
+           "numero": "704",
+           "titulo": "Dificuldade",
+           "polo": "tese"
+          },
+          {
+           "numero": "705",
+           "titulo": "Facilidade",
+           "polo": "antitese"
+          },
+          {
+           "numero": "706",
+           "titulo": "Estorvo",
+           "polo": "tese"
+          },
+          {
+           "numero": "707",
+           "titulo": "Auxílio",
+           "polo": "antitese"
+          },
+          {
+           "numero": "708",
+           "titulo": "Oposição",
+           "polo": "tese"
+          },
+          {
+           "numero": "709",
+           "titulo": "Cooperação",
+           "polo": "antitese"
+          },
+          {
+           "numero": "710",
+           "titulo": "Oponente",
+           "polo": "tese"
+          },
+          {
+           "numero": "711",
+           "titulo": "Auxiliar",
+           "polo": "antitese"
+          },
+          {
+           "numero": "712",
+           "titulo": "Partido",
+           "polo": "neutro"
+          },
+          {
+           "numero": "713",
+           "titulo": "Discórdia",
+           "polo": "tese"
+          },
+          {
+           "numero": "714",
+           "titulo": "Concórdia",
+           "polo": "antitese"
+          },
+          {
+           "numero": "715",
+           "titulo": "Desafio",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "II. Ativo",
+         "grupos": [
+          {
+           "numero": "716",
+           "titulo": "Ataque",
+           "polo": "tese"
+          },
+          {
+           "numero": "717",
+           "titulo": "Defesa",
+           "polo": "antitese"
+          },
+          {
+           "numero": "718",
+           "titulo": "Retaliação",
+           "polo": "tese"
+          },
+          {
+           "numero": "719",
+           "titulo": "Renitência",
+           "polo": "antitese"
+          },
+          {
+           "numero": "720",
+           "titulo": "Contenda",
+           "polo": "tese"
+          },
+          {
+           "numero": "721",
+           "titulo": "Paz",
+           "polo": "antitese"
+          },
+          {
+           "numero": "722",
+           "titulo": "Guerra",
+           "polo": "tese"
+          },
+          {
+           "numero": "723",
+           "titulo": "Pacificação",
+           "polo": "antitese"
+          },
+          {
+           "numero": "724",
+           "titulo": "Mediação",
+           "polo": "neutro"
+          },
+          {
+           "numero": "725",
+           "titulo": "Submissão",
+           "polo": "neutro"
+          },
+          {
+           "numero": "726",
+           "titulo": "Combatente",
+           "polo": "neutro"
+          },
+          {
+           "numero": "727",
+           "titulo": "Potencial de guerra",
+           "polo": "neutro"
+          },
+          {
+           "numero": "728",
+           "titulo": "Arena",
+           "polo": "neutro"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nome": "5o) Resultados da ação",
+       "grupos": [
+        {
+         "numero": "729",
+         "titulo": "Acabamento",
+         "polo": "tese"
+        },
+        {
+         "numero": "730",
+         "titulo": "Não acabamento",
+         "polo": "antitese"
+        },
+        {
+         "numero": "731",
+         "titulo": "Sucesso",
+         "polo": "tese"
+        },
+        {
+         "numero": "732",
+         "titulo": "Insucesso",
+         "polo": "antitese"
+        },
+        {
+         "numero": "733",
+         "titulo": "Troféu = panóplia",
+         "polo": "neutro"
+        },
+        {
+         "numero": "734",
+         "titulo": "Prosperidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "735",
+         "titulo": "Adversidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "736",
+         "titulo": "Mediocridade",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "II",
+     "nome": "VONTADE COM REFERÊNCIA À SOCIEDADE",
+     "subdivisoes": [
+      {
+       "nome": "1o) Geral",
+       "grupos": [
+        {
+         "numero": "737",
+         "titulo": "Autoridade",
+         "polo": "tese"
+        },
+        {
+         "numero": "738",
+         "titulo": "(Ausência de autoridade)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "739",
+         "titulo": "(Abuso ou demasia do poder)",
+         "polo": "tese"
+        },
+        {
+         "numero": "740",
+         "titulo": "Tolerância",
+         "polo": "antitese"
+        },
+        {
+         "numero": "741",
+         "titulo": "Comando",
+         "polo": "neutro"
+        },
+        {
+         "numero": "742",
+         "titulo": "Desobediência",
+         "polo": "tese"
+        },
+        {
+         "numero": "743",
+         "titulo": "Obediência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "744",
+         "titulo": "Obrigatoriedade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "745",
+         "titulo": "Amo",
+         "polo": "tese"
+        },
+        {
+         "numero": "746",
+         "titulo": "Servo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "747",
+         "titulo": "(Insígnia de autoridade)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "748",
+         "titulo": "Liberdade",
+         "polo": "tese"
+        },
+        {
+         "numero": "749",
+         "titulo": "Sujeição",
+         "polo": "antitese"
+        },
+        {
+         "numero": "750",
+         "titulo": "Libertação",
+         "polo": "tese"
+        },
+        {
+         "numero": "751",
+         "titulo": "Restrição",
+         "polo": "antitese"
+        },
+        {
+         "numero": "752",
+         "titulo": "(Meios de constrangimento)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "753",
+         "titulo": "Carcereiro",
+         "polo": "tese"
+        },
+        {
+         "numero": "754",
+         "titulo": "Preso",
+         "polo": "antitese"
+        },
+        {
+         "numero": "755",
+         "titulo": "(Autoridade delegada)",
+         "polo": "tese"
+        },
+        {
+         "numero": "756",
+         "titulo": "Revogação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "757",
+         "titulo": "Resignação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "758",
+         "titulo": "Consignatário",
+         "polo": "neutro"
+        },
+        {
+         "numero": "759",
+         "titulo": "Deputado",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Especial",
+       "grupos": [
+        {
+         "numero": "760",
+         "titulo": "Permissão",
+         "polo": "tese"
+        },
+        {
+         "numero": "761",
+         "titulo": "Proibição",
+         "polo": "antitese"
+        },
+        {
+         "numero": "762",
+         "titulo": "Consentimento",
+         "polo": "tese"
+        },
+        {
+         "numero": "763",
+         "titulo": "Oferta",
+         "polo": "tese"
+        },
+        {
+         "numero": "764",
+         "titulo": "Recusa",
+         "polo": "antitese"
+        },
+        {
+         "numero": "765",
+         "titulo": "Pedido",
+         "polo": "tese"
+        },
+        {
+         "numero": "766",
+         "titulo": "(Pedido negativo)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "767",
+         "titulo": "Peticionário",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Condicional",
+       "grupos": [
+        {
+         "numero": "768",
+         "titulo": "Promessa",
+         "polo": "neutro"
+        },
+        {
+         "numero": "769",
+         "titulo": "Contrato",
+         "polo": "neutro"
+        },
+        {
+         "numero": "770",
+         "titulo": "Condições",
+         "polo": "neutro"
+        },
+        {
+         "numero": "771",
+         "titulo": "Fiança",
+         "polo": "neutro"
+        },
+        {
+         "numero": "772",
+         "titulo": "Observância",
+         "polo": "tese"
+        },
+        {
+         "numero": "773",
+         "titulo": "Inobservância",
+         "polo": "antitese"
+        },
+        {
+         "numero": "774",
+         "titulo": "Compromisso",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Relações referentes à posse",
+       "secoes": [
+        {
+         "nome": "I. Propriedade em geral",
+         "grupos": [
+          {
+           "numero": "775",
+           "titulo": "Aquisição",
+           "polo": "tese"
+          },
+          {
+           "numero": "776",
+           "titulo": "Perda",
+           "polo": "antitese"
+          },
+          {
+           "numero": "777",
+           "titulo": "Posse",
+           "polo": "neutro"
+          },
+          {
+           "numero": "777a",
+           "titulo": "(Falta de dono)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "778",
+           "titulo": "(Posse em comum)",
+           "polo": "neutro"
+          },
+          {
+           "numero": "779",
+           "titulo": "Possuidor",
+           "polo": "neutro"
+          },
+          {
+           "numero": "780",
+           "titulo": "Propriedade",
+           "polo": "neutro"
+          },
+          {
+           "numero": "781",
+           "titulo": "Retenção",
+           "polo": "tese"
+          },
+          {
+           "numero": "782",
+           "titulo": "(Abandono de propriedade)",
+           "polo": "antitese"
+          }
+         ]
+        },
+        {
+         "nome": "II. Transferência de propriedade",
+         "grupos": [
+          {
+           "numero": "783",
+           "titulo": "Transmissão",
+           "polo": "neutro"
+          },
+          {
+           "numero": "784",
+           "titulo": "Doação",
+           "polo": "tese"
+          },
+          {
+           "numero": "785",
+           "titulo": "Recebimento",
+           "polo": "antitese"
+          },
+          {
+           "numero": "786",
+           "titulo": "Partilha",
+           "polo": "neutro"
+          },
+          {
+           "numero": "787",
+           "titulo": "Empréstimo",
+           "polo": "tese"
+          },
+          {
+           "numero": "788",
+           "titulo": "(Levantamento de empréstimo)",
+           "polo": "tese"
+          },
+          {
+           "numero": "789",
+           "titulo": "Apropriação",
+           "polo": "tese"
+          },
+          {
+           "numero": "790",
+           "titulo": "Restituição",
+           "polo": "antitese"
+          },
+          {
+           "numero": "791",
+           "titulo": "Furto",
+           "polo": "neutro"
+          },
+          {
+           "numero": "792",
+           "titulo": "Ladrão",
+           "polo": "neutro"
+          },
+          {
+           "numero": "793",
+           "titulo": "Presa",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "III. Troca de propriedade",
+         "grupos": [
+          {
+           "numero": "794",
+           "titulo": "Permuta",
+           "polo": "neutro"
+          },
+          {
+           "numero": "795",
+           "titulo": "Compra",
+           "polo": "tese"
+          },
+          {
+           "numero": "796",
+           "titulo": "Venda",
+           "polo": "antitese"
+          },
+          {
+           "numero": "797",
+           "titulo": "Mercador",
+           "polo": "neutro"
+          },
+          {
+           "numero": "798",
+           "titulo": "Mercadoria",
+           "polo": "neutro"
+          },
+          {
+           "numero": "799",
+           "titulo": "Mercado",
+           "polo": "neutro"
+          }
+         ]
+        },
+        {
+         "nome": "IV. Relações monetárias",
+         "grupos": [
+          {
+           "numero": "800",
+           "titulo": "Dinheiro",
+           "polo": "neutro"
+          },
+          {
+           "numero": "801",
+           "titulo": "Tesoureiro",
+           "polo": "neutro"
+          },
+          {
+           "numero": "802",
+           "titulo": "Tesouraria",
+           "polo": "neutro"
+          },
+          {
+           "numero": "803",
+           "titulo": "Riqueza",
+           "polo": "tese"
+          },
+          {
+           "numero": "804",
+           "titulo": "Pobreza",
+           "polo": "antitese"
+          },
+          {
+           "numero": "805",
+           "titulo": "Crédito",
+           "polo": "tese"
+          },
+          {
+           "numero": "806",
+           "titulo": "Dívida",
+           "polo": "antitese"
+          },
+          {
+           "numero": "807",
+           "titulo": "Pagamento",
+           "polo": "tese"
+          },
+          {
+           "numero": "808",
+           "titulo": "(Falta de pagamento)",
+           "polo": "antitese"
+          },
+          {
+           "numero": "809",
+           "titulo": "Despesa",
+           "polo": "tese"
+          },
+          {
+           "numero": "810",
+           "titulo": "Receita",
+           "polo": "antitese"
+          },
+          {
+           "numero": "811",
+           "titulo": "Contabilidade",
+           "polo": "neutro"
+          },
+          {
+           "numero": "812",
+           "titulo": "Preço",
+           "polo": "tese"
+          },
+          {
+           "numero": "813",
+           "titulo": "Desconto",
+           "polo": "antitese"
+          },
+          {
+           "numero": "814",
+           "titulo": "Carestia",
+           "polo": "tese"
+          },
+          {
+           "numero": "815",
+           "titulo": "Barateza",
+           "polo": "antitese"
+          },
+          {
+           "numero": "816",
+           "titulo": "Liberalidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "817",
+           "titulo": "Economia",
+           "polo": "antitese"
+          },
+          {
+           "numero": "818",
+           "titulo": "Prodigalidade",
+           "polo": "tese"
+          },
+          {
+           "numero": "819",
+           "titulo": "Sovinaria",
+           "polo": "antitese"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "classe": "VI",
+   "nome": "AFEIÇÕES",
+   "nome_completo": "CLASSE VI. AFEIÇÕES",
+   "faixa": [
+    820,
+    1000
+   ],
+   "divisoes": [
+    {
+     "divisao": "I",
+     "nome": "AFEIÇÕES EM GERAL",
+     "subdivisoes": [
+      {
+       "nome": null,
+       "grupos": [
+        {
+         "numero": "820",
+         "titulo": "Qualidades",
+         "polo": "neutro"
+        },
+        {
+         "numero": "821",
+         "titulo": "Sentimento",
+         "polo": "neutro"
+        },
+        {
+         "numero": "822",
+         "titulo": "Interesse",
+         "polo": "tese"
+        },
+        {
+         "numero": "823",
+         "titulo": "Desinteresse",
+         "polo": "antitese"
+        },
+        {
+         "numero": "824",
+         "titulo": "Excitação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "825",
+         "titulo": "(Excesso de sensibilidade)",
+         "polo": "tese"
+        },
+        {
+         "numero": "826",
+         "titulo": "(Ausência de excitabilidade)",
+         "polo": "antitese"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "II",
+     "nome": "AFEIÇÕES PESSOAIS",
+     "subdivisoes": [
+      {
+       "nome": "1o) Passivas",
+       "grupos": [
+        {
+         "numero": "827",
+         "titulo": "Prazer",
+         "polo": "tese"
+        },
+        {
+         "numero": "828",
+         "titulo": "Sofrimento",
+         "polo": "antitese"
+        },
+        {
+         "numero": "829",
+         "titulo": "(Causa, fonte de prazer)",
+         "polo": "tese"
+        },
+        {
+         "numero": "830",
+         "titulo": "(Causa, fonte de sofrimentos)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "831",
+         "titulo": "Contentamento",
+         "polo": "tese"
+        },
+        {
+         "numero": "832",
+         "titulo": "Descontentamento",
+         "polo": "antitese"
+        },
+        {
+         "numero": "833",
+         "titulo": "Saudade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "834",
+         "titulo": "Alívio",
+         "polo": "tese"
+        },
+        {
+         "numero": "835",
+         "titulo": "Agravação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "836",
+         "titulo": "Alegria",
+         "polo": "tese"
+        },
+        {
+         "numero": "837",
+         "titulo": "Tristeza",
+         "polo": "antitese"
+        },
+        {
+         "numero": "838",
+         "titulo": "(Manifestações de prazer)",
+         "polo": "tese"
+        },
+        {
+         "numero": "839",
+         "titulo": "(Manifestações de dor)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "840",
+         "titulo": "Divertimento",
+         "polo": "tese"
+        },
+        {
+         "numero": "841",
+         "titulo": "Enfado",
+         "polo": "antitese"
+        },
+        {
+         "numero": "842",
+         "titulo": "Espírito",
+         "polo": "tese"
+        },
+        {
+         "numero": "843",
+         "titulo": "(Pobreza de espírito)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "844",
+         "titulo": "Humorista",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Particulares",
+       "grupos": [
+        {
+         "numero": "845",
+         "titulo": "Beleza",
+         "polo": "tese"
+        },
+        {
+         "numero": "846",
+         "titulo": "Fealdade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "847",
+         "titulo": "Ornamento",
+         "polo": "tese"
+        },
+        {
+         "numero": "848",
+         "titulo": "Mancha",
+         "polo": "antitese"
+        },
+        {
+         "numero": "849",
+         "titulo": "Simplicidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "850",
+         "titulo": "Bom gosto",
+         "polo": "tese"
+        },
+        {
+         "numero": "851",
+         "titulo": "Moda",
+         "polo": "tese"
+        },
+        {
+         "numero": "852",
+         "titulo": "(Ausência de gosto)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "853",
+         "titulo": "Ridicularia",
+         "polo": "neutro"
+        },
+        {
+         "numero": "854",
+         "titulo": "Janota",
+         "polo": "neutro"
+        },
+        {
+         "numero": "855",
+         "titulo": "Afetação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "856",
+         "titulo": "Ridicularização",
+         "polo": "neutro"
+        },
+        {
+         "numero": "857",
+         "titulo": "(Objeto ou causa de riso)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "858",
+         "titulo": "Esperança",
+         "polo": "tese"
+        },
+        {
+         "numero": "859",
+         "titulo": "(Ausência, necessidade, perda de esperança)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "860",
+         "titulo": "Medo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "861",
+         "titulo": "(Ausência de medo)",
+         "polo": "tese"
+        },
+        {
+         "numero": "862",
+         "titulo": "Covardia",
+         "polo": "antitese"
+        },
+        {
+         "numero": "863",
+         "titulo": "Temeridade",
+         "polo": "tese"
+        },
+        {
+         "numero": "864",
+         "titulo": "Cautela",
+         "polo": "antitese"
+        },
+        {
+         "numero": "865",
+         "titulo": "Desejo",
+         "polo": "tese"
+        },
+        {
+         "numero": "866",
+         "titulo": "Indiferença",
+         "polo": "antitese"
+        },
+        {
+         "numero": "867",
+         "titulo": "Aversão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "868",
+         "titulo": "(Dificuldade de contentar-se)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "869",
+         "titulo": "Saciedade",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Em contemplação",
+       "grupos": [
+        {
+         "numero": "870",
+         "titulo": "Admiração",
+         "polo": "tese"
+        },
+        {
+         "numero": "871",
+         "titulo": "(Ausência de admiração)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "872",
+         "titulo": "Prodígio",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "5o) Extrínsecas",
+       "grupos": [
+        {
+         "numero": "873",
+         "titulo": "Fama",
+         "polo": "tese"
+        },
+        {
+         "numero": "874",
+         "titulo": "Infamação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "875",
+         "titulo": "Nobreza",
+         "polo": "tese"
+        },
+        {
+         "numero": "876",
+         "titulo": "Título",
+         "polo": "tese"
+        },
+        {
+         "numero": "877",
+         "titulo": "Plebeísmo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "878",
+         "titulo": "Orgulho",
+         "polo": "tese"
+        },
+        {
+         "numero": "879",
+         "titulo": "Humildade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "880",
+         "titulo": "Vaidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "881",
+         "titulo": "Modéstia",
+         "polo": "antitese"
+        },
+        {
+         "numero": "882",
+         "titulo": "Ostentação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "883",
+         "titulo": "Celebração",
+         "polo": "neutro"
+        },
+        {
+         "numero": "884",
+         "titulo": "Jactância",
+         "polo": "neutro"
+        },
+        {
+         "numero": "885",
+         "titulo": "Insolência",
+         "polo": "tese"
+        },
+        {
+         "numero": "886",
+         "titulo": "Servilismo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "887",
+         "titulo": "Fanfarrão",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "III",
+     "nome": "AFEIÇÕES SIMPÁTICAS",
+     "subdivisoes": [
+      {
+       "nome": "1o) Sociais",
+       "grupos": [
+        {
+         "numero": "888",
+         "titulo": "Amizade",
+         "polo": "tese"
+        },
+        {
+         "numero": "889",
+         "titulo": "Inimizade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "890",
+         "titulo": "Amigo",
+         "polo": "tese"
+        },
+        {
+         "numero": "891",
+         "titulo": "Inimigo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "892",
+         "titulo": "Sociabilidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "893",
+         "titulo": "Reclusão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "894",
+         "titulo": "Cortesia",
+         "polo": "tese"
+        },
+        {
+         "numero": "895",
+         "titulo": "Descortesia",
+         "polo": "antitese"
+        },
+        {
+         "numero": "896",
+         "titulo": "Congratulação",
+         "polo": "neutro"
+        },
+        {
+         "numero": "897",
+         "titulo": "Amor",
+         "polo": "tese"
+        },
+        {
+         "numero": "898",
+         "titulo": "Ódio",
+         "polo": "antitese"
+        },
+        {
+         "numero": "899",
+         "titulo": "Favorito",
+         "polo": "neutro"
+        },
+        {
+         "numero": "900",
+         "titulo": "Ressentimento",
+         "polo": "neutro"
+        },
+        {
+         "numero": "901",
+         "titulo": "Irascibilidade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "901a",
+         "titulo": "(Temperamento sombrio)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "902",
+         "titulo": "(Manifestações de afeto ou de amor)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "903",
+         "titulo": "Casamento",
+         "polo": "tese"
+        },
+        {
+         "numero": "904",
+         "titulo": "Celibato",
+         "polo": "antitese"
+        },
+        {
+         "numero": "905",
+         "titulo": "Divórcio",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Altruístas",
+       "grupos": [
+        {
+         "numero": "906",
+         "titulo": "Benevolência",
+         "polo": "tese"
+        },
+        {
+         "numero": "907",
+         "titulo": "Malevolência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "908",
+         "titulo": "Maldição",
+         "polo": "neutro"
+        },
+        {
+         "numero": "909",
+         "titulo": "Ameaça",
+         "polo": "neutro"
+        },
+        {
+         "numero": "910",
+         "titulo": "Filantropia",
+         "polo": "tese"
+        },
+        {
+         "numero": "911",
+         "titulo": "Misantropia",
+         "polo": "antitese"
+        },
+        {
+         "numero": "912",
+         "titulo": "Benfeitor",
+         "polo": "tese"
+        },
+        {
+         "numero": "913",
+         "titulo": "(Ente malfazejo)",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Especiais",
+       "grupos": [
+        {
+         "numero": "914",
+         "titulo": "Clemência",
+         "polo": "tese"
+        },
+        {
+         "numero": "914a",
+         "titulo": "Inclemência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "915",
+         "titulo": "Condolência",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Retrospectivas",
+       "grupos": [
+        {
+         "numero": "916",
+         "titulo": "Gratidão",
+         "polo": "tese"
+        },
+        {
+         "numero": "917",
+         "titulo": "Ingratidão",
+         "polo": "antitese"
+        },
+        {
+         "numero": "918",
+         "titulo": "Perdão",
+         "polo": "tese"
+        },
+        {
+         "numero": "919",
+         "titulo": "Vingança",
+         "polo": "antitese"
+        },
+        {
+         "numero": "920",
+         "titulo": "Ciúme",
+         "polo": "neutro"
+        },
+        {
+         "numero": "921",
+         "titulo": "Inveja",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "IV",
+     "nome": "AFEIÇÕES MORAIS",
+     "subdivisoes": [
+      {
+       "nome": "1o) Obrigações",
+       "grupos": [
+        {
+         "numero": "922",
+         "titulo": "Justiça",
+         "polo": "tese"
+        },
+        {
+         "numero": "923",
+         "titulo": "Injustiça",
+         "polo": "antitese"
+        },
+        {
+         "numero": "924",
+         "titulo": "Direito",
+         "polo": "tese"
+        },
+        {
+         "numero": "925",
+         "titulo": "(Ausência de direito)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "926",
+         "titulo": "Dever",
+         "polo": "tese"
+        },
+        {
+         "numero": "927",
+         "titulo": "(Falta de cumprimento de dever)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "927a",
+         "titulo": "Isenção",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Sentimentos",
+       "grupos": [
+        {
+         "numero": "928",
+         "titulo": "Respeito",
+         "polo": "tese"
+        },
+        {
+         "numero": "929",
+         "titulo": "Desrespeito",
+         "polo": "antitese"
+        },
+        {
+         "numero": "930",
+         "titulo": "Desprezo",
+         "polo": "neutro"
+        },
+        {
+         "numero": "931",
+         "titulo": "Aprovação",
+         "polo": "tese"
+        },
+        {
+         "numero": "932",
+         "titulo": "Reprovação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "933",
+         "titulo": "Lisonja",
+         "polo": "tese"
+        },
+        {
+         "numero": "934",
+         "titulo": "Difamação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "935",
+         "titulo": "Adulador",
+         "polo": "tese"
+        },
+        {
+         "numero": "936",
+         "titulo": "Difamador",
+         "polo": "antitese"
+        },
+        {
+         "numero": "937",
+         "titulo": "Justificação",
+         "polo": "tese"
+        },
+        {
+         "numero": "938",
+         "titulo": "Acusação",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Condições",
+       "grupos": [
+        {
+         "numero": "939",
+         "titulo": "Probidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "940",
+         "titulo": "Desonestidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "941",
+         "titulo": "Velhaco",
+         "polo": "neutro"
+        },
+        {
+         "numero": "942",
+         "titulo": "Altruísmo",
+         "polo": "tese"
+        },
+        {
+         "numero": "943",
+         "titulo": "Egoísmo",
+         "polo": "antitese"
+        },
+        {
+         "numero": "944",
+         "titulo": "Virtude",
+         "polo": "tese"
+        },
+        {
+         "numero": "945",
+         "titulo": "Desvirtude",
+         "polo": "antitese"
+        },
+        {
+         "numero": "946",
+         "titulo": "Inocência",
+         "polo": "tese"
+        },
+        {
+         "numero": "947",
+         "titulo": "Culpa",
+         "polo": "antitese"
+        },
+        {
+         "numero": "948",
+         "titulo": "Homem bom",
+         "polo": "tese"
+        },
+        {
+         "numero": "949",
+         "titulo": "Homem ruim",
+         "polo": "antitese"
+        },
+        {
+         "numero": "950",
+         "titulo": "Penitência",
+         "polo": "tese"
+        },
+        {
+         "numero": "951",
+         "titulo": "Impenitência",
+         "polo": "antitese"
+        },
+        {
+         "numero": "952",
+         "titulo": "Expiação",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Prática",
+       "grupos": [
+        {
+         "numero": "953",
+         "titulo": "Temperança",
+         "polo": "tese"
+        },
+        {
+         "numero": "954",
+         "titulo": "Intemperança",
+         "polo": "antitese"
+        },
+        {
+         "numero": "954a",
+         "titulo": "Sensualista",
+         "polo": "neutro"
+        },
+        {
+         "numero": "955",
+         "titulo": "Ascetismo",
+         "polo": "neutro"
+        },
+        {
+         "numero": "956",
+         "titulo": "Jejum",
+         "polo": "tese"
+        },
+        {
+         "numero": "957",
+         "titulo": "Gula",
+         "polo": "antitese"
+        },
+        {
+         "numero": "958",
+         "titulo": "Abstemia",
+         "polo": "tese"
+        },
+        {
+         "numero": "959",
+         "titulo": "Embriaguez",
+         "polo": "antitese"
+        },
+        {
+         "numero": "960",
+         "titulo": "Pureza",
+         "polo": "tese"
+        },
+        {
+         "numero": "961",
+         "titulo": "Impureza",
+         "polo": "antitese"
+        },
+        {
+         "numero": "962",
+         "titulo": "Libertino",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "5o) Instituições",
+       "grupos": [
+        {
+         "numero": "963",
+         "titulo": "Legalidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "964",
+         "titulo": "(Ausência ou violação da lei)",
+         "polo": "antitese"
+        },
+        {
+         "numero": "965",
+         "titulo": "Jurisdição",
+         "polo": "neutro"
+        },
+        {
+         "numero": "966",
+         "titulo": "Tribunal",
+         "polo": "neutro"
+        },
+        {
+         "numero": "967",
+         "titulo": "Juiz",
+         "polo": "neutro"
+        },
+        {
+         "numero": "968",
+         "titulo": "Advogado",
+         "polo": "neutro"
+        },
+        {
+         "numero": "969",
+         "titulo": "Demanda",
+         "polo": "neutro"
+        },
+        {
+         "numero": "970",
+         "titulo": "Absolvição",
+         "polo": "tese"
+        },
+        {
+         "numero": "971",
+         "titulo": "Condenação",
+         "polo": "antitese"
+        },
+        {
+         "numero": "972",
+         "titulo": "Punição",
+         "polo": "neutro"
+        },
+        {
+         "numero": "973",
+         "titulo": "Recompensa",
+         "polo": "tese"
+        },
+        {
+         "numero": "974",
+         "titulo": "Penalidade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "975",
+         "titulo": "(Instrumento de punição)",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "divisao": "V",
+     "nome": "AFEIÇÕES RELIGIOSAS",
+     "subdivisoes": [
+      {
+       "nome": "1o) Seres sobre-humanos e regiões",
+       "grupos": [
+        {
+         "numero": "976",
+         "titulo": "Divindade",
+         "polo": "neutro"
+        },
+        {
+         "numero": "977",
+         "titulo": "Santo",
+         "polo": "tese"
+        },
+        {
+         "numero": "978",
+         "titulo": "Demônio",
+         "polo": "antitese"
+        },
+        {
+         "numero": "979",
+         "titulo": "Entidades divinas",
+         "polo": "tese"
+        },
+        {
+         "numero": "980",
+         "titulo": "Entidades demoníacas",
+         "polo": "antitese"
+        },
+        {
+         "numero": "981",
+         "titulo": "Céu",
+         "polo": "tese"
+        },
+        {
+         "numero": "982",
+         "titulo": "Inferno",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "2o) Doutrinas",
+       "grupos": [
+        {
+         "numero": "983",
+         "titulo": "Teologia",
+         "polo": "neutro"
+        },
+        {
+         "numero": "983a",
+         "titulo": "Ortodoxia",
+         "polo": "tese"
+        },
+        {
+         "numero": "984",
+         "titulo": "Heterodoxia",
+         "polo": "antitese"
+        },
+        {
+         "numero": "985",
+         "titulo": "Revelação",
+         "polo": "tese"
+        },
+        {
+         "numero": "986",
+         "titulo": "Pseudorrevelação",
+         "polo": "antitese"
+        }
+       ]
+      },
+      {
+       "nome": "3o) Sentimentos",
+       "grupos": [
+        {
+         "numero": "987",
+         "titulo": "Piedade = religiosidade",
+         "polo": "tese"
+        },
+        {
+         "numero": "988",
+         "titulo": "Impiedade",
+         "polo": "antitese"
+        },
+        {
+         "numero": "988a",
+         "titulo": "Carola",
+         "polo": "neutro"
+        },
+        {
+         "numero": "989",
+         "titulo": "Irreligião",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "4o) Atos",
+       "grupos": [
+        {
+         "numero": "990",
+         "titulo": "Culto",
+         "polo": "neutro"
+        },
+        {
+         "numero": "991",
+         "titulo": "Idolatria",
+         "polo": "neutro"
+        },
+        {
+         "numero": "992",
+         "titulo": "Bruxaria",
+         "polo": "neutro"
+        },
+        {
+         "numero": "993",
+         "titulo": "Encantamento",
+         "polo": "neutro"
+        },
+        {
+         "numero": "994",
+         "titulo": "Feiticeiro",
+         "polo": "neutro"
+        }
+       ]
+      },
+      {
+       "nome": "5o) Instituições",
+       "grupos": [
+        {
+         "numero": "995",
+         "titulo": "Cargos da Igreja",
+         "polo": "neutro"
+        },
+        {
+         "numero": "996",
+         "titulo": "(Classe clerical)",
+         "polo": "tese"
+        },
+        {
+         "numero": "997",
+         "titulo": "Secular",
+         "polo": "antitese"
+        },
+        {
+         "numero": "998",
+         "titulo": "Rito",
+         "polo": "neutro"
+        },
+        {
+         "numero": "999",
+         "titulo": "(Vestes canônicas ou litúrgicas)",
+         "polo": "neutro"
+        },
+        {
+         "numero": "1000",
+         "titulo": "Templo",
+         "polo": "neutro"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

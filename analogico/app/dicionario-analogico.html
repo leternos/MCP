@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dicionário Analógico da Língua Portuguesa — Consulta</title>
+<style>
+  :root {
+    --ink:#1c1b16; --paper:#ede6d0; --paper-raised:#e3dabd; --line:#b7ac86;
+    --muted:#766f59; --thesis:#2b4c7e; --thesis-soft:#dbe3f0;
+    --antithesis:#a23628; --antithesis-soft:#f2ded8; --tertiary:#96700f;
+    --font-display:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+    --font-body:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,serif;
+    --shadow:0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark){:root{
+    --ink:#ece4cd; --paper:#16130e; --paper-raised:#201b13; --line:#4d4635;
+    --muted:#a89f87; --thesis:#85acdf; --thesis-soft:#253248;
+    --antithesis:#e2725f; --antithesis-soft:#472621; --tertiary:#d3a53d;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+  }}
+  :root[data-theme="dark"]{
+    --ink:#ece4cd; --paper:#16130e; --paper-raised:#201b13; --line:#4d4635;
+    --muted:#a89f87; --thesis:#85acdf; --thesis-soft:#253248;
+    --antithesis:#e2725f; --antithesis-soft:#472621; --tertiary:#d3a53d;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+  }
+  :root[data-theme="light"]{
+    --ink:#1c1b16; --paper:#ede6d0; --paper-raised:#e3dabd; --line:#b7ac86;
+    --muted:#766f59; --thesis:#2b4c7e; --thesis-soft:#dbe3f0;
+    --antithesis:#a23628; --antithesis-soft:#f2ded8; --tertiary:#96700f;
+    --shadow:0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--font-body); line-height:1.5;
+    display:flex; flex-direction:column; height:100vh; overflow:hidden;
+  }
+  a{color:inherit}
+  header{
+    flex:0 0 auto; border-bottom:1px solid var(--line);
+    background:var(--paper-raised); padding:.6rem .9rem;
+    display:flex; align-items:center; gap:.75rem; flex-wrap:wrap;
+  }
+  .brand{display:flex; align-items:baseline; gap:.5rem; min-width:0}
+  .brand .logo{font-size:1.2rem}
+  .brand h1{font-family:var(--font-display); font-size:.95rem; font-weight:800; letter-spacing:.01em; margin:0; white-space:nowrap}
+  .brand .sub{font-family:var(--font-display); font-size:.66rem; color:var(--muted); text-transform:uppercase; letter-spacing:.08em}
+  .searchwrap{flex:1 1 320px; position:relative; min-width:200px}
+  #q{width:100%; font-family:var(--font-body); font-size:1rem; padding:.55rem .75rem .55rem 2rem;
+    border:1px solid var(--line); border-radius:9px; background:var(--paper); color:var(--ink); outline:none}
+  #q:focus{border-color:var(--thesis); box-shadow:0 0 0 3px var(--thesis-soft)}
+  .searchwrap .icon{position:absolute; left:.6rem; top:50%; transform:translateY(-50%); color:var(--muted); font-size:.95rem; pointer-events:none}
+  .btn{font-family:var(--font-display); font-size:.75rem; font-weight:700; padding:.5rem .7rem;
+    border:1px solid var(--line); border-radius:8px; background:var(--paper); color:var(--ink); cursor:pointer; white-space:nowrap}
+  .btn:hover{border-color:var(--thesis); color:var(--thesis)}
+  .layout{flex:1 1 auto; display:grid; grid-template-columns:340px 1fr; min-height:0}
+  aside{border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; background:var(--paper-raised)}
+  .tabs{display:flex; border-bottom:1px solid var(--line); flex:0 0 auto}
+  .tab{flex:1; font-family:var(--font-display); font-size:.72rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:.06em; padding:.55rem; text-align:center; background:none; border:none; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent}
+  .tab[aria-selected="true"]{color:var(--thesis); border-bottom-color:var(--thesis)}
+  .panel{flex:1 1 auto; overflow-y:auto; min-height:0}
+  .panel-note{padding:.5rem .8rem; font-family:var(--font-display); font-size:.68rem; color:var(--muted); border-bottom:1px solid var(--line)}
+  .res{padding:.55rem .8rem; border-bottom:1px solid var(--line)}
+  .res .term{font-family:var(--font-body); font-size:.98rem}
+  .res .chips{margin-top:.3rem; display:flex; flex-wrap:wrap; gap:.28rem}
+  .gchip{font-family:var(--font-display); font-size:.72rem; font-weight:700; padding:.14rem .42rem;
+    border-radius:999px; cursor:pointer; border:1px solid var(--line); background:var(--paper); color:var(--ink);
+    display:inline-flex; gap:.3rem; align-items:center}
+  .gchip .tt{font-weight:400; color:var(--muted); font-family:var(--font-body)}
+  .gchip:hover{border-color:var(--thesis); color:var(--thesis)}
+  .gchip.tese{border-left:3px solid var(--thesis)}
+  .gchip.antitese{border-left:3px solid var(--antithesis)}
+  .gchip.neutro{border-left:3px solid var(--tertiary)}
+  .sugg{padding:.6rem .8rem; font-family:var(--font-display); font-size:.8rem; color:var(--muted)}
+  .sugg b{color:var(--thesis); cursor:pointer}
+  .tree{padding:.4rem .3rem .4rem .5rem}
+  .tree details{margin:.1rem 0}
+  .tree summary{cursor:pointer; font-family:var(--font-display); list-style:none; padding:.2rem .3rem; border-radius:6px}
+  .tree summary::-webkit-details-marker{display:none}
+  .tree summary:hover{background:var(--paper)}
+  .tree .cls{font-weight:800; font-size:.8rem}
+  .tree .div{font-weight:700; font-size:.74rem; color:var(--muted); margin-left:.7rem}
+  .tree .sub{font-size:.7rem; color:var(--muted); margin:.25rem 0 .1rem 1.4rem; font-family:var(--font-display); text-transform:uppercase; letter-spacing:.04em}
+  .tree .glist{display:flex; flex-wrap:wrap; gap:.25rem; margin:.1rem 0 .3rem 1.4rem}
+  main{overflow-y:auto; min-height:0; padding:1.4rem clamp(1rem,4vw,3rem) 3rem}
+  .wrap{max-width:820px; margin:0 auto}
+  .eyebrow{font-family:var(--font-display); font-size:.68rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:0 0 .5rem}
+  .breadcrumb{font-family:var(--font-display); font-size:.72rem; color:var(--muted); margin:0 0 1.1rem; display:flex; flex-wrap:wrap; gap:.35rem; align-items:center}
+  .breadcrumb .sep{opacity:.5}
+  .duality{display:grid; grid-template-columns:1fr auto 1fr; gap:0; align-items:stretch; border:1px solid var(--line);
+    border-radius:14px; overflow:hidden; background:var(--paper-raised); box-shadow:var(--shadow)}
+  .duality.solo{grid-template-columns:1fr}
+  .hblock{position:relative; padding:1.5rem 1.4rem; overflow:hidden}
+  .hblock.thesis{background:linear-gradient(180deg,var(--thesis-soft),transparent 70%)}
+  .hblock.antithesis{background:linear-gradient(180deg,var(--antithesis-soft),transparent 70%)}
+  .hblock.link{cursor:pointer}
+  .hblock.link:hover{filter:brightness(1.04)}
+  .watermark{position:absolute; right:.6rem; bottom:-.4rem; font-family:var(--font-display); font-weight:800; font-size:5.5rem; line-height:1; opacity:.09}
+  .mark{font-family:var(--font-display); font-size:1rem}
+  .thesis .mark,.thesis .watermark{color:var(--thesis)}
+  .antithesis .mark,.antithesis .watermark{color:var(--antithesis)}
+  .headword{font-family:var(--font-body); font-size:1.9rem; font-weight:700; margin:.15rem 0 .1rem; line-height:1.1}
+  .gnum{font-family:var(--font-display); font-size:.7rem; font-weight:700; color:var(--muted)}
+  .youare{display:inline-block; margin-top:.4rem; font-family:var(--font-display); font-size:.6rem; font-weight:700;
+    letter-spacing:.06em; text-transform:uppercase; color:var(--muted); border:1px dashed var(--line); border-radius:999px; padding:.1rem .45rem}
+  .divider{width:1px; background:var(--line)}
+  .classes-grid{display:grid; grid-template-columns:1fr 1fr; gap:.9rem; margin:1.3rem 0}
+  .class-card{border:1px solid var(--line); border-left:3px solid var(--card-accent,var(--thesis)); border-radius:11px; padding:.85rem 1rem; background:var(--paper-raised)}
+  .class-card.full{grid-column:1 / -1}
+  .class-label{font-family:var(--font-display); font-size:.63rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--card-accent,var(--thesis)); margin:0 0 .35rem}
+  .class-words{margin:0; font-size:1rem; line-height:1.6}
+  .phrases{border:1px solid var(--line); border-left:3px solid var(--tertiary); border-radius:11px; padding:.85rem 1rem; margin:1.1rem 0; background:var(--paper-raised)}
+  .phrases .class-label{color:var(--tertiary)}
+  .phrases p:last-child{margin:0; font-style:italic}
+  .recap{border:1px dashed var(--line); border-radius:11px; padding:.85rem 1rem; margin:1.1rem 0}
+  .xref{font-family:var(--font-display); font-weight:700; font-size:.82em; color:var(--thesis); text-decoration:none; border-bottom:1px dotted var(--thesis); cursor:pointer; padding:0 .05em}
+  .xref:hover{background:var(--thesis-soft)}
+  .xrefs{display:flex; flex-wrap:wrap; gap:.4rem; margin:.3rem 0 1.4rem}
+  .colophon{font-family:var(--font-display); font-size:.66rem; color:var(--muted); border-top:1px solid var(--line); padding-top:.8rem; margin-top:1.6rem}
+  .welcome{text-align:center; max-width:640px; margin:6vh auto 0}
+  .welcome .big{font-size:3rem; margin:0 0 .4rem}
+  .welcome h2{font-family:var(--font-body); font-size:1.6rem; margin:.2rem 0}
+  .welcome p{color:var(--muted); font-size:1rem}
+  .welcome .feat{display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; margin-top:1.2rem}
+  .stat{font-family:var(--font-display); font-size:.72rem; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:.3rem .7rem}
+  #overlay{position:fixed; inset:0; background:var(--paper); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:.8rem; z-index:50; font-family:var(--font-display)}
+  .spinner{width:34px; height:34px; border:3px solid var(--line); border-top-color:var(--thesis); border-radius:50%; animation:spin 1s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr}
+    aside{position:absolute; inset:0 40% 0 0; z-index:20; box-shadow:var(--shadow); display:none}
+    aside.open{display:flex}
+    .classes-grid{grid-template-columns:1fr}
+    .duality{grid-template-columns:1fr}
+    .divider{display:none}
+  }
+</style>
+</head>
+<body>
+<div id="overlay"><div class="spinner"></div><div>Carregando o dicionário…</div></div>
+
+<header>
+  <div class="brand"><span class="logo">📖</span>
+    <h1>Dicionário Analógico</h1><span class="sub">Azevedo · Roget</span></div>
+  <div class="searchwrap">
+    <span class="icon">☌</span>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"
+      placeholder="Busque uma palavra, ideia ou nº de grupo…  (tecle /)">
+  </div>
+  <button class="btn" id="btn-random" title="Grupo ao acaso">Acaso</button>
+  <button class="btn" id="btn-theme" title="Alternar tema">Tema</button>
+</header>
+
+<div class="layout">
+  <aside id="aside">
+    <div class="tabs">
+      <button class="tab" id="tab-busca" aria-selected="true">Busca</button>
+      <button class="tab" id="tab-classes" aria-selected="false">Classes</button>
+    </div>
+    <div class="panel" id="panel-busca"><div class="panel-note" id="reshint">Digite acima para consultar o índice geral.</div><div id="results"></div></div>
+    <div class="panel" id="panel-classes" style="display:none"><div class="tree" id="tree"></div></div>
+  </aside>
+  <main><div class="wrap" id="detail"></div></main>
+</div>
+
+<script src="dados-grupos.js"></script>
+<script src="dados-indice.js"></script>
+<script src="dados-classificacao.js"></script>
+<script>
+(function(){
+  "use strict";
+  var $ = function(s){return document.querySelector(s);};
+  var GRUPOS = window.GRUPOS||[], INDICE = window.INDICE||[], CLASSIF = window.CLASSIF||{};
+  var GMAP = {}, KEYS = [], EXACT = Object.create(null);
+
+  function norm(s){
+    return (s||"").normalize("NFKD").replace(/[̀-ͯ]/g,"")
+      .toLowerCase().replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+  }
+  function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+  function build(){
+    for(var i=0;i<GRUPOS.length;i++) GMAP[GRUPOS[i].n]=GRUPOS[i];
+    for(var j=0;j<INDICE.length;j++){
+      var k=norm(INDICE[j].t); KEYS.push(k);
+      (EXACT[k]||(EXACT[k]=[])).push(j);
+    }
+  }
+
+  function search(raw){
+    var q=norm(raw);
+    if(!q) return {q:"",exact:[],rows:[],sugg:[]};
+    var out={q:q,rows:[],sugg:[],jump:null};
+    var gm=raw.match(/^\s*(?:grupo\s*)?(\d{1,4}[a-z]?)\s*$/i);
+    if(gm && GMAP[gm[1]]) out.jump=gm[1];
+    var seen=Object.create(null), rows=[];
+    function pushIdx(list){for(var i=0;i<list.length;i++){if(!seen[list[i]]){seen[list[i]]=1; rows.push(INDICE[list[i]]);}}}
+    if(EXACT[q]) pushIdx(EXACT[q]);
+    if(q.length>=2){
+      var starts=[], incl=[], cap=400;
+      for(var i=0;i<KEYS.length && (starts.length+incl.length)<cap;i++){
+        var k=KEYS[i];
+        if(k===q) continue;
+        if(k.indexOf(q)===0) starts.push(i);
+        else if(k.indexOf(q)>=0) incl.push(i);
+      }
+      starts.sort(function(a,b){return KEYS[a].length-KEYS[b].length;});
+      incl.sort(function(a,b){return KEYS[a].length-KEYS[b].length;});
+      pushIdx(starts); pushIdx(incl);
+    }
+    if(rows.length===0 && q.length>=3) out.sugg=fuzzy(q);
+    out.rows=rows.slice(0,120);
+    return out;
+  }
+  function lev(a,b){
+    var m=a.length,n=b.length; if(Math.abs(m-n)>3) return 99;
+    var d=[]; for(var i=0;i<=m;i++)d[i]=[i];
+    for(var j=0;j<=n;j++)d[0][j]=j;
+    for(i=1;i<=m;i++)for(j=1;j<=n;j++){
+      var c=a.charCodeAt(i-1)===b.charCodeAt(j-1)?0:1;
+      d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);
+    }
+    return d[m][n];
+  }
+  function fuzzy(q){
+    var c=q[0], best=[];
+    for(var i=0;i<KEYS.length;i++){
+      var k=KEYS[i]; if(k[0]!==c || Math.abs(k.length-q.length)>3) continue;
+      var dist=lev(q,k), ratio=1-dist/Math.max(q.length,k.length);
+      if(ratio>=0.72) best.push([ratio,INDICE[i].t]);
+    }
+    best.sort(function(a,b){return b[0]-a[0];});
+    var uniq=[], s=Object.create(null);
+    for(i=0;i<best.length && uniq.length<6;i++){var t=best[i][1]; if(!s[t]){s[t]=1; uniq.push(t);}}
+    return uniq;
+  }
+
+  function chip(n){
+    var g=GMAP[n]; if(!g) return '<span class="gchip">'+esc(n)+'</span>';
+    return '<span class="gchip '+g.p+'" data-g="'+esc(n)+'">'+esc(n)+' <span class="tt">'+esc(g.t)+'</span></span>';
+  }
+  function renderResults(r){
+    var hint=$("#reshint"), box=$("#results");
+    if(!r.q){hint.textContent="Digite acima para consultar o índice geral."; box.innerHTML=""; return;}
+    if(r.jump){ openGroup(r.jump); }
+    var html="";
+    if(r.rows.length===0 && r.sugg.length){
+      html='<div class="sugg">Sem correspondência exata. Você quis dizer: '+
+        r.sugg.map(function(t){return '<b data-s="'+esc(t)+'">'+esc(t)+'</b>';}).join(", ")+'?</div>';
+      hint.textContent="0 resultados";
+    } else if(r.rows.length===0){
+      if(r.jump){ var gj=GMAP[r.jump]||{}; hint.textContent="Grupo aberto →";
+        html='<div class="sugg">Abri o grupo <b data-g="'+esc(r.jump)+'">'+esc(r.jump)+'. '+esc(gj.t||"")+'</b> ao lado.</div>'; }
+      else { hint.textContent="0 resultados"; html='<div class="sugg">Nada encontrado para “'+esc(r.q)+'”.</div>'; }
+    } else {
+      hint.textContent=r.rows.length+(r.rows.length>=120?"+ ":" ")+"entrada(s) do índice";
+      for(var i=0;i<r.rows.length;i++){
+        var e=r.rows[i];
+        html+='<div class="res"><div class="term">'+esc(e.t)+'</div><div class="chips">'+e.g.map(chip).join("")+'</div></div>';
+      }
+    }
+    box.innerHTML=html;
+  }
+
+  function linkify(text){
+    return esc(text).replace(/(^|[^0-9A-Za-zÀ-ÿ])(\d{1,4}[a-z]?)(?![0-9A-Za-z])/g,
+      function(m,pre,num){
+        if(GMAP[num]) return pre+'<a class="xref" data-g="'+num+'" title="'+esc(GMAP[num].t)+'">'+num+'</a>';
+        return m;
+      });
+  }
+
+  var SEC=[["substantivos","Substantivos"],["verbos","Verbos"],["adjetivos","Adjetivos"],
+    ["adverbios","Advérbios"],["interjeicoes","Interjeições"],["outros","Outras classes"]];
+  function hblock(g,side,active){
+    if(!g) return "";
+    var mark=side==="thesis"?"▲":"▼";
+    return '<div class="hblock '+side+(active?"":" link")+'" data-g="'+esc(g.n)+'">'+
+      '<span class="watermark">'+esc(g.n)+'</span><span class="mark">'+mark+'</span>'+
+      '<div class="gnum">Grupo '+esc(g.n)+'</div>'+
+      '<h2 class="headword">'+esc(g.t)+'</h2>'+
+      (active?'<span class="youare">você está aqui</span>':'')+'</div>';
+  }
+  function renderGroup(g){
+    var acc = g.p==="antitese" ? "var(--antithesis)" : (g.p==="neutro"?"var(--tertiary)":"var(--thesis)");
+    var thesisG, antiG, activeSide;
+    if(g.p==="antitese" && g.a && GMAP[g.a]){ thesisG=GMAP[g.a]; antiG=g; activeSide="antithesis"; }
+    else { thesisG=g; antiG=(g.a&&GMAP[g.a])?GMAP[g.a]:null; activeSide="thesis"; }
+
+    var bc='<span>Classe '+esc(romanClasse(g.c))+' · '+esc(nomeClasse(g.c))+'</span>';
+    if(g.d) bc+='<span class="sep">›</span><span>'+esc(g.d)+'</span>';
+    if(g.s) bc+='<span class="sep">›</span><span>'+esc(g.s)+'</span>';
+    if(g.ss) bc+='<span class="sep">›</span><span>'+esc(g.ss)+'</span>';
+
+    var duality='<div class="duality'+(antiG?'':' solo')+'">'+
+      hblock(thesisG,"thesis",activeSide==="thesis")+
+      (antiG?'<div class="divider"></div>'+hblock(antiG,"antithesis",activeSide==="antithesis"):'')+'</div>';
+
+    var cards="";
+    for(var i=0;i<SEC.length;i++){
+      var key=SEC[i][0], v=g.sec[key];
+      if(!v) continue;
+      var full=(key==="interjeicoes"||key==="outros")?" full":"";
+      cards+='<div class="class-card'+full+'" style="--card-accent:'+acc+'">'+
+        '<p class="class-label">'+SEC[i][1]+'</p><p class="class-words">'+linkify(v)+'</p></div>';
+    }
+    var gridHtml=cards?'<div class="classes-grid">'+cards+'</div>':'';
+    var phrases=g.sec.frases?'<div class="phrases"><p class="class-label">Frases</p><p>'+linkify(g.sec.frases)+'</p></div>':'';
+
+    var recap="";
+    if(antiG){
+      var sub=antiG.sec.substantivos||"";
+      recap='<div class="recap"><p class="class-label" style="color:var(--antithesis)">'+
+        '<a class="xref" data-g="'+esc(antiG.n)+'" style="color:var(--antithesis);border-bottom-color:var(--antithesis)">'+
+        esc(antiG.n)+'. '+esc(antiG.t)+' ▼</a> — antagônico</p>'+
+        '<p class="class-words">'+linkify(sub.slice(0,320))+(sub.length>320?'…':'')+'</p></div>';
+    }
+    var xrefs="";
+    if(g.r && g.r.length){
+      xrefs='<p class="eyebrow" style="margin-bottom:.4rem">Remissões</p><div class="xrefs">'+g.r.map(chip).join("")+'</div>';
+    }
+    $("#detail").innerHTML=
+      '<p class="eyebrow">Dicionário Analógico da Língua Portuguesa</p>'+
+      '<p class="breadcrumb">'+bc+'</p>'+duality+gridHtml+phrases+recap+xrefs+
+      '<p class="colophon">Francisco Ferreira dos Santos Azevedo — Dicionário Analógico da Língua Portuguesa · '+
+      GRUPOS.length+' grupos · método Roget</p>';
+    var mn=$("main"); if(mn) mn.scrollTop=0;
+  }
+
+  function romanClasse(c){var m=/CLASSE\s+([IVX]+)/.exec(c||"");return m?m[1]:"";}
+  function nomeClasse(c){
+    var map={I:"Relações abstratas",II:"Espaço",III:"Matéria",IV:"Entendimento",V:"Vontade",VI:"Afeições"};
+    return map[romanClasse(c)]||"";
+  }
+
+  function openGroup(n,push){
+    var g=GMAP[n]; if(!g) return;
+    renderGroup(g);
+    if(push!==false && location.hash!=="#g="+n) history.pushState({g:n},"","#g="+n);
+    if(window.innerWidth<=760) $("#aside").classList.remove("open");
+  }
+
+  function buildTree(){
+    if(!CLASSIF.classes) return;
+    var h="";
+    CLASSIF.classes.forEach(function(c){
+      h+='<details><summary class="cls">Classe '+esc(c.classe)+'. '+esc(c.nome)+
+         ' <span class="tt" style="color:var(--muted);font-weight:400">'+c.faixa[0]+'–'+c.faixa[1]+'</span></summary>';
+      c.divisoes.forEach(function(d){
+        h+='<details><summary class="div">Divisão '+esc(d.divisao)+'. '+esc(d.nome)+'</summary>';
+        d.subdivisoes.forEach(function(s){
+          if(s.nome) h+='<div class="sub">'+esc(s.nome)+'</div>';
+          if(s.secoes) s.secoes.forEach(function(x){ if(x.nome) h+='<div class="sub">'+esc(x.nome)+'</div>'; h+=glist(x.grupos); });
+          if(s.grupos && s.grupos.length) h+=glist(s.grupos);
+        });
+        h+='</details>';
+      });
+      h+='</details>';
+    });
+    $("#tree").innerHTML=h;
+  }
+  function glist(gs){
+    return '<div class="glist">'+gs.map(function(g){
+      return '<span class="gchip '+g.polo+'" data-g="'+esc(g.numero)+'">'+esc(g.numero)+' <span class="tt">'+esc(g.titulo)+'</span></span>';
+    }).join("")+'</div>';
+  }
+
+  function welcome(){
+    var picks=["858","897","859","361","500","933"].filter(function(n){return GMAP[n];});
+    $("#detail").innerHTML='<div class="welcome"><div class="big">📖</div>'+
+      '<h2>Do sentido à palavra</h2>'+
+      '<p>Diferente do dicionário comum, aqui você parte de uma <em>ideia</em> e chega às palavras. '+
+      'Busque um termo, uma expressão, ou um número de grupo — e navegue pelas remissões e pelos pares tese ▲ / antítese ▼.</p>'+
+      '<div class="feat"><span class="stat">'+GRUPOS.length+' grupos</span>'+
+      '<span class="stat">'+INDICE.length.toLocaleString("pt-BR")+' termos no índice</span>'+
+      '<span class="stat">6 classes · 24 divisões</span></div>'+
+      '<div class="feat" style="margin-top:.8rem">'+picks.map(chip).join("")+'</div></div>';
+  }
+
+  var t;
+  function onInput(){
+    var v=$("#q").value;
+    clearTimeout(t);
+    t=setTimeout(function(){ renderResults(search(v)); },110);
+  }
+  document.addEventListener("click",function(e){
+    var el=e.target.closest("[data-g]");
+    if(el){ openGroup(el.getAttribute("data-g")); return; }
+    var s=e.target.closest("[data-s]");
+    if(s){ $("#q").value=s.getAttribute("data-s"); onInput(); $("#q").focus(); }
+  });
+  function selTab(which){
+    var b=which==="busca";
+    $("#tab-busca").setAttribute("aria-selected",b);
+    $("#tab-classes").setAttribute("aria-selected",!b);
+    $("#panel-busca").style.display=b?"":"none";
+    $("#panel-classes").style.display=b?"none":"";
+  }
+  $("#tab-busca").onclick=function(){selTab("busca");};
+  $("#tab-classes").onclick=function(){selTab("classes");};
+  $("#q").addEventListener("input",onInput);
+  $("#q").addEventListener("keydown",function(e){
+    if(e.key==="Enter"){
+      var r=search($("#q").value);
+      if(r.jump){openGroup(r.jump);}
+      else if(r.rows.length && r.rows[0].g.length){openGroup(r.rows[0].g[0]);}
+      if(window.innerWidth<=760) $("#aside").classList.remove("open");
+    } else if(e.key==="Escape"){ $("#q").value=""; renderResults(search("")); }
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key==="/" && document.activeElement!==$("#q")){ e.preventDefault(); $("#q").focus(); }
+  });
+  $("#btn-random").onclick=function(){ openGroup(GRUPOS[Math.floor(Math.random()*GRUPOS.length)].n); };
+  $("#btn-theme").onclick=function(){
+    var cur=document.documentElement.getAttribute("data-theme");
+    var next=cur==="dark"?"light":(cur==="light"?"dark":(matchMedia("(prefers-color-scheme: dark)").matches?"light":"dark"));
+    document.documentElement.setAttribute("data-theme",next);
+    try{localStorage.setItem("da-theme",next);}catch(_){}
+  };
+  window.addEventListener("popstate",function(){
+    var m=/#g=(.+)/.exec(location.hash);
+    if(m) openGroup(decodeURIComponent(m[1]),false); else welcome();
+  });
+
+  function init(){
+    try{var th=localStorage.getItem("da-theme"); if(th) document.documentElement.setAttribute("data-theme",th);}catch(_){}
+    build(); buildTree();
+    var m=/#g=(.+)/.exec(location.hash);
+    if(m && GMAP[decodeURIComponent(m[1])]) openGroup(decodeURIComponent(m[1]),false); else welcome();
+    $("#overlay").style.display="none";
+    $("#q").focus();
+  }
+  if(GRUPOS.length && INDICE.length){ setTimeout(init,0); }
+  else { $("#overlay").innerHTML='<div style="max-width:340px;text-align:center;font-family:var(--font-display)">Dados nao carregaram. Abra este arquivo na mesma pasta que dados-grupos.js, dados-indice.js e dados-classificacao.js.</div>'; }
+})();
+</script>
+</body>
+</html>
