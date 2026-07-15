@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dicionarios": {
+      "command": "python",
+      "args": ["-m", "dicionarios_mcp"],
+      "cwd": "/ABSOLUTE/PATH/TO/mcp/server",
+      "env": {
+        "DICT_RAG_DATA": "/ABSOLUTE/PATH/TO/combined/data"
+      }
+    }
+  }
+}
