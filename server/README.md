@@ -78,7 +78,19 @@ python -m dicionarios_mcp             # roda o servidor (stdio)
 ```
 
 Ou, se instalado como pacote, use o entry point `dicionarios-mcp` em `command`.
-Um exemplo pronto está em [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json).
+Exemplos prontos: [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json)
+e [`examples/claude_desktop_config.windows.json`](examples/claude_desktop_config.windows.json).
+
+### Windows
+
+O servidor MCP roda **na sua máquina**, então ele lê os arquivos locais direto do
+disco — não é preciso subir nada. Aponte `DICT_RAG_DATA` para a pasta do
+`combined.json` (ex.: `C:\Users\<voce>\OneDrive\Desktop\dict-rag\data`).
+
+> ⚠️ Em JSON, as barras invertidas do caminho precisam ser **duplicadas**
+> (`C:\\Users\\...`) — ou use barras normais (`C:/Users/...`). Prefira o
+> `python.exe` do venv em `command` para garantir o `mcp` disponível. Veja
+> [`examples/claude_desktop_config.windows.json`](examples/claude_desktop_config.windows.json).
 
 ## Arquitetura
 

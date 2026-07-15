@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dicionarios": {
+      "command": "C:\\CAMINHO\\PARA\\MCP\\server\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "dicionarios_mcp"],
+      "cwd": "C:\\CAMINHO\\PARA\\MCP\\server",
+      "env": {
+        "DICT_RAG_DATA": "C:\\Users\\gcfor\\OneDrive\\Desktop\\dict-rag\\data"
+      }
+    }
+  }
+}
