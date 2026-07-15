@@ -1,0 +1,20 @@
+[project]
+name = "dicionarios-mcp"
+version = "0.1.0"
+description = "Servidor MCP unificado dos tres dicionarios de portugues (Ad Verbum, Rocha Pombo/Sinonimos, Analogico/Roget)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "mcp>=1.2.0",
+]
+
+[project.scripts]
+dicionarios-mcp = "dicionarios_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["dicionarios_mcp"]

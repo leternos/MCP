@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Caches SQLite das skills originais (gerados em runtime)
+*.sqlite
+
+# Dados grandes nao versionados do Ad Verbum
+dicionario/data/combined.json
