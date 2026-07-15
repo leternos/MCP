@@ -1,0 +1,62 @@
+DICIONÁRIO DE SINÔNIMOS — Rocha Pombo
+Guia Rápido de Uso
+
+
+O QUE É ISSO?
+
+O clássico "Dicionário de Sinônimos da Língua Portuguesa", de Rocha Pombo
+(2ª ed., Academia Brasileira de Letras) — 951 verbetes. Ao buscar uma
+palavra, você vê o grupo de sinônimos a que ela pertence e a discussão que
+distingue cada termo (as notas de Roquete, Bruns., Lacerda, etc.).
+
+
+COMO ABRIR
+
+Dê um duplo clique em "Iniciar Sinonimos.bat".
+
+Uma janela preta vai abrir — é o programa rodando por trás das cenas.
+Pode deixar minimizada, não precisa mexer nela.
+
+O navegador abre sozinho, já pronto pra usar.
+
+Não precisa instalar NADA: o app usa apenas o Python que já vem instalado
+(biblioteca padrão). Nenhum pacote extra é necessário.
+
+
+COMO BUSCAR UMA PALAVRA
+
+Digite a palavra na caixa de busca e clique em "Buscar" (ou aperte Enter).
+
+O grupo de sinônimos aparece abaixo, com o termo que você buscou destacado
+entre as palavras do grupo. Uma mesma palavra pode aparecer em vários
+grupos de sentido — todos são mostrados.
+
+
+USANDO PELO CELULAR OU TABLET
+
+Com o computador ligado e na mesma rede Wi-Fi, abra o navegador do celular
+e digite o endereço que aparece na janela preta do programa, algo como:
+
+  http://192.168.x.x:8732
+
+Esse endereço pode mudar se o computador reiniciar ou trocar de rede —
+confira sempre na janela preta antes de acessar pelo celular.
+
+
+PARA ENCERRAR
+
+Feche a janela preta (ou clique no X dela). Isso desliga o programa.
+Para usar de novo, é só abrir o atalho outra vez.
+
+
+SE NÃO ENCONTRAR UMA PALAVRA
+
+O sistema sugere palavras parecidas quando não encontra exatamente o que
+foi digitado (mesma busca "fuzzy" do Ad Verbum).
+
+
+FONTE
+
+Rocha Pombo. Dicionário de Sinônimos da Língua Portuguesa. 2ª ed.
+Rio de Janeiro: Academia Brasileira de Letras, 2011.
+(Coleção Antônio de Morais Silva, v. 10.)
