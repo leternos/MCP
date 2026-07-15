@@ -11,6 +11,7 @@ dependencies = [
 
 [project.scripts]
 dicionarios-mcp = "dicionarios_mcp.server:main"
+dicionarios-mcp-check = "dicionarios_mcp.selftest:main"
 
 [build-system]
 requires = ["hatchling"]

@@ -52,10 +52,18 @@ Cada fonte pode ser sobrescrita por variável de ambiente:
 
 ## Instalação e execução
 
+**Windows (mais fácil):** dê um duplo clique em
+**`Instalar e Testar Dicionarios.bat`** — ele cria o `.venv`, instala, testa os
+dicionários e **imprime a configuração pronta** (com os caminhos da sua máquina)
+para colar no Claude Desktop. Guia amigável em [`LEIA-ME.txt`](LEIA-ME.txt).
+
+**Manual:**
+
 ```bash
 cd server
 uv venv && uv pip install -e .        # ou: python -m venv .venv && pip install -e .
 python -m dicionarios_mcp             # roda o servidor (stdio)
+dicionarios-mcp-check                 # autoteste + imprime a config pronta
 ```
 
 ## Configuração no cliente MCP

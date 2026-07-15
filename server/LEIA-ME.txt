@@ -1,0 +1,61 @@
+DICIONÁRIOS MCP — Guia Rápido (Windows)
+=======================================
+
+O QUE É ISSO?
+
+Um único servidor MCP que reúne os seus três dicionários de português:
+  • Definições (Ad Verbum — 4 obras comparadas)
+  • Sinônimos (Rocha Pombo)
+  • Analógico (método Roget)
+
+Depois de configurado, eles aparecem como ferramentas dentro do Claude
+Desktop — é só pedir "sinônimos de esperança" ou "buscar_tudo coragem".
+
+
+COMO INSTALAR (uma vez só)
+
+Dê um duplo clique em "Instalar e Testar Dicionarios.bat".
+
+Uma janela preta abre e faz tudo sozinha:
+  1. cria o ambiente do Python (.venv) e instala o servidor;
+  2. testa os dicionários e mostra se cada um está OK;
+  3. IMPRIME um bloco de configuração já pronto, com os caminhos da
+     sua máquina preenchidos.
+
+Você só precisa ter o Python 3.10+ instalado (https://python.org —
+marque "Add Python to PATH" na instalação).
+
+
+COMO LIGAR NO CLAUDE DESKTOP
+
+1. Copie o bloco JSON que a janela preta mostrou no final.
+2. Abra o arquivo de configuração do Claude Desktop:
+      %APPDATA%\Claude\claude_desktop_config.json
+   (cole esse caminho na barra do Explorador de Arquivos e Enter;
+    se o arquivo não existir, crie um com esse nome.)
+3. Cole o bloco lá dentro e salve.
+4. FECHE e abra o Claude Desktop de novo.
+
+Pronto — as ferramentas de dicionário já ficam disponíveis no chat.
+
+
+E O DICIONÁRIO DE DEFINIÇÕES (Ad Verbum)?
+
+Sinônimos e Analógico já funcionam de imediato (os dados vêm no repo).
+O de Definições precisa do arquivo grande "combined.json". O launcher
+procura ele automaticamente em:
+      %USERPROFILE%\OneDrive\Desktop\dict-rag\data\combined.json
+      %USERPROFILE%\Desktop\dict-rag\data\combined.json
+Se o seu estiver em outro lugar, defina a variável DICT_RAG_DATA
+apontando para a PASTA do combined.json antes de rodar o .bat, ou
+edite o "env" no bloco de configuração.
+
+Você NÃO precisa subir esse arquivo para lugar nenhum: o servidor roda
+na sua máquina e lê o combined.json direto do seu disco.
+
+
+PARA CONFERIR
+
+No Claude Desktop, peça para chamar a ferramenta "status": ela diz quais
+dicionários estão ativos. Se algum aparecer como "faltando", rode o .bat
+de novo depois de ajustar o caminho.
